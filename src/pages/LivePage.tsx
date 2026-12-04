@@ -31,6 +31,7 @@ import {
   Link,
 } from "react-router-dom";
 
+import LiveRequestsPanel from "../components/live/LiveRequestsPanel";
 import LiveSetWorkspace from "../components/live/LiveSetWorkspace";
 
 import {
@@ -1151,6 +1152,7 @@ export default function LivePage() {
           </div>
         </header>
 
+        <LiveRequestsPanel />
         <LiveSetWorkspace
           tracks={tracks}
           playlists={playlists}
@@ -1256,6 +1258,7 @@ export default function LivePage() {
         </div>
       </header>
 
+      <LiveRequestsPanel />
       <LiveSetWorkspace
         tracks={tracks}
         playlists={playlists}
