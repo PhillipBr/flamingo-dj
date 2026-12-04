@@ -15,6 +15,8 @@ import {
   Link,
 } from "react-router-dom";
 
+import { getCategoryTrackIds, getPlaylistCategories } from "../data/playlistCategories";
+
 import PlaylistActionsMenu from "../components/playlists/PlaylistActionsMenu";
 import PlaylistFormModal from "../components/playlists/PlaylistFormModal";
 import PlaylistKeywordsModal from "../components/playlists/PlaylistKeywordsModal";
@@ -110,6 +112,14 @@ export default function PlaylistsPage() {
       playlists,
       searchTerm,
     ]);
+
+  const [grouped, setGrouped] = useState(true);
+  const categories = useMemo(() => getPlaylistCategories(playlists), [playlists]);
+  const categoryPlaylistIds = new Set(categories.flatMap((category) => category.playlists.map(({ id }) => id)));
+  const showCategories = grouped && !searchTerm.trim() && categories.length > 0;
+  const standalonePlaylists = showCategories
+    ? visiblePlaylists.filter(({ id }) => !categoryPlaylistIds.has(id))
+    : visiblePlaylists;
 
   function openCreateForm() {
     setEditingPlaylist(
@@ -398,6 +408,36 @@ export default function PlaylistsPage() {
           </span>
         </div>
 
+        <div className="playlist-category__links" role="group" aria-label="Playlist view">
+          <button type="button" aria-pressed={grouped} onClick={() => setGrouped(true)}>Categories</button>
+          <button type="button" aria-pressed={!grouped} onClick={() => setGrouped(false)}>All playlists</button>
+        </div>
+
+        {showCategories && (
+          <div className="playlist-category__groups">
+            {categories.map((category) => (
+              <div className="playlist-category" key={category.id}>
+                <details>
+                  <summary>{category.name} <small>({category.playlists.length})</small></summary>
+                  <ul>
+                    {category.playlists.map((playlist) => (
+                      <li key={playlist.id}>
+                        <Link to={"/playlists/" + encodeURIComponent(playlist.id)}>{playlist.name}</Link>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+                <Link className="primary-button playlist-category__open"
+                  aria-label={"Open all " + category.name + " tracks"}
+                  to={"/playlists/category/" + category.id}>
+                  Open all <small>({getCategoryTrackIds(category.playlists).length})</small>
+                </Link>
+              </div>
+            ))}
+          </div>
+        )}
+
+        {(!showCategories || standalonePlaylists.length > 0) && (
         <div className="playlists-list">
           <div className="playlists-list__header">
             <span>
@@ -422,9 +462,9 @@ export default function PlaylistsPage() {
           </div>
 
           {
-            visiblePlaylists.length >
+            standalonePlaylists.length >
             0 ? (
-              visiblePlaylists.map(
+              standalonePlaylists.map(
                 (playlist) => (
                   <div
                     className="playlist-row"
@@ -550,6 +590,7 @@ export default function PlaylistsPage() {
             )
           }
         </div>
+        )}
       </section>
 
       <PlaylistFormModal

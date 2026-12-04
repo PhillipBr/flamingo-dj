@@ -921,3 +921,71 @@
     width: 100%;
   }
 }
+
+.playlist-category__groups {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.playlist-category {
+  position: relative;
+  padding: 0 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+}
+
+.playlist-category summary {
+  padding: 14px 130px 14px 0;
+  min-height: 56px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.playlist-category__open {
+  position: absolute;
+  top: 7px;
+  right: 8px;
+  white-space: nowrap;
+}
+
+.playlist-category ul {
+  margin: 0 0 10px;
+  padding-left: 20px;
+}
+
+.playlist-category li a {
+  display: block;
+  padding: 10px 0;
+}
+
+.playlist-category__links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.playlist-category__links button,
+.playlist-category__links a {
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.playlist-category__links button[aria-pressed="true"] {
+  border-color: #e54488;
+}
+
+.playlist-category__tracks {
+  padding: 0;
+  list-style: none;
+}
+
+.playlist-category__tracks li {
+  display: grid;
+  gap: 4px;
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}

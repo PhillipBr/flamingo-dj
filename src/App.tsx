@@ -8,6 +8,7 @@ import AppLayout from "./components/layout/AppLayout";
 import DashboardPage from "./pages/DashboardPage";
 import LivePage from "./pages/LivePage";
 import PlaylistDetailPage from "./pages/PlaylistDetailPage";
+import PlaylistCategoryPage from "./pages/PlaylistCategoryPage";
 import PlaylistsPage from "./pages/PlaylistsPage";
 import TracksPage from "./pages/TracksPage";
 
@@ -34,6 +35,8 @@ export default function App() {
             <PlaylistsPage />
           }
         />
+
+        <Route path="playlists/category/:categoryId" element={<PlaylistCategoryPage />} />
 
         <Route
           path="playlists/:playlistId"
