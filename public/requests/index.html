@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141016">
+<title>Song requests · Flamingo DJ</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141016;color:#fff4fb;font:1rem system-ui,sans-serif}main{max-width:650px;margin:auto;padding:0 18px 32px}.hero{margin:0 -18px;padding:26px 18px 24px;background:radial-gradient(ellipse at 95% 0,#681c43,transparent 72%),linear-gradient(135deg,#301323,#171017);border-bottom:1px solid #4e2c40}.brand{display:flex;align-items:center;gap:9px;font-size:.9rem;font-weight:750;letter-spacing:.04em}.brand img{width:34px;height:34px;object-fit:contain}h1{margin:14px 0 4px;font-size:clamp(2.2rem,8vw,3.5rem);line-height:1;letter-spacing:-.05em}.hero p{margin:10px 0 0;color:#e1c4d3}.search{position:sticky;top:0;z-index:1;background:#141016;padding:14px 0 9px}.search input{width:100%;padding:14px 16px;border:1px solid #6c3b58;border-radius:13px;background:#261b27;color:inherit;font:inherit}.search input::placeholder{color:#cfb5c4}button,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #ff92bf;outline-offset:3px}.categories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:4px 0 10px}.categories button,.more,select{min-height:44px;padding:8px 10px;border:1px solid #51364b;border-radius:11px;background:#221923;font-size:.9rem}.categories button[aria-pressed=true]{border-color:#ff77ad;background:#48243a;color:#ffdcf0}select{width:100%;margin:0 0 8px}header.results{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:18px}h2{margin:0;font-size:1.18rem}#count{font-size:.85rem;color:#cfb5c4}ul{list-style:none;margin:10px 0 0;padding:0;border:1px solid #443244;border-radius:14px;background:#201721}li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;padding:9px 11px;min-height:64px}li+li{border-top:1px solid #443244}li strong,li span{display:block;overflow-wrap:anywhere}li span{color:#cfb5c4;font-size:.875rem;margin-top:2px}.request{border:1px solid #f67baa;border-radius:9px;min-height:44px;padding:0 9px;background:#f591b9;color:#341226;font-weight:750;font-size:.875rem;white-space:nowrap}.more{width:100%;margin-top:12px}.empty{margin:12px 0;color:#e1c4d3}[hidden]{display:none!important}@media(min-width:540px){.categories{grid-template-columns:repeat(4,minmax(0,1fr))}} 
+</style>
+<main>
+ <header class="hero">
+  <div class="brand"><img src="flamingo.png" alt=""> Flamingo DJ</div>
+  <h1>Request a song</h1>
+  <p>Search for a track or browse the DJ’s playlists.</p>
+ </header>
+ <div class="search"><input id="search" type="search" aria-label="Search song or artist" placeholder="Search song or artist…" autocomplete="off"></div>
+ <nav class="categories" id="categories" aria-label="Music categories"></nav>
+ <select id="playlists" aria-label="Choose a playlist" hidden></select>
+ <header class="results"><h2 id="heading">Popular tracks</h2><span id="count" role="status"></span></header>
+ <ul id="tracks" hidden></ul>
+ <p id="empty" class="empty" hidden>No tracks found.</p>
+ <button id="reset" class="more" type="button" hidden>Search all tracks</button>
+ <button id="more" class="more" type="button" hidden>Show more tracks</button>
+</main>
+<script src="catalog.js"></script>
+<script src="guest.js"></script>
+</html>

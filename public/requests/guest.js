@@ -1,0 +1,88 @@
+"use strict";
+
+const { categories, playlists, tracks } = window.flamingoCatalog;
+const search = document.querySelector("#search");
+const categoryNav = document.querySelector("#categories");
+const playlistSelect = document.querySelector("#playlists");
+const list = document.querySelector("#tracks");
+const more = document.querySelector("#more");
+const reset = document.querySelector("#reset");
+const empty = document.querySelector("#empty");
+const heading = document.querySelector("#heading");
+const count = document.querySelector("#count");
+const normalize = (value) => value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+const ranked = Object.entries(tracks).map(([id, [title, artist, popularity]]) => ({
+  id, title, artist, popularity, search: normalize(title + " " + artist),
+})).sort((first, second) =>
+  second.popularity - first.popularity || first.title.localeCompare(second.title)
+);
+const batch = 40;
+let categoryIndex = -1;
+let limit = batch;
+let activeIds;
+
+function selectCategory(index) {
+  categoryIndex = index;
+  categoryNav.querySelectorAll("button").forEach((button, position) => {
+    button.setAttribute("aria-pressed", String(position === index + 1));
+  });
+  const category = categories[index];
+  playlistSelect.hidden = !category;
+  playlistSelect.replaceChildren();
+  if (category) {
+    playlistSelect.add(new Option("All " + category.name, ""));
+    for (const id of category.playlists) playlistSelect.add(new Option(playlists[id].name, id));
+  }
+  updateScope();
+}
+
+function updateScope() {
+  const category = categories[categoryIndex];
+  const playlist = playlists[playlistSelect.value];
+  activeIds = category && new Set(playlist?.tracks ?? category.playlists.flatMap((id) => playlists[id].tracks));
+  limit = batch;
+  render();
+}
+
+function render() {
+  const terms = normalize(search.value).trim().split(/\s+/).filter(Boolean);
+  const matches = ranked.filter((track) =>
+    (!activeIds || activeIds.has(track.id)) && terms.every((term) => track.search.includes(term))
+  );
+  const playlist = playlists[playlistSelect.value];
+  heading.textContent = playlist?.name ?? categories[categoryIndex]?.name ?? (terms.length ? "Search results" : "Popular tracks");
+  count.textContent = matches.length.toLocaleString() + (matches.length === 1 ? " track" : " tracks");
+  list.hidden = matches.length === 0;
+  empty.hidden = matches.length > 0;
+  reset.hidden = matches.length > 0 || categoryIndex === -1;
+  more.hidden = matches.length <= limit;
+  list.replaceChildren(...matches.slice(0, limit).map(({ title, artist }) => {
+    const row = document.createElement("li");
+    const info = document.createElement("div");
+    const name = document.createElement("strong");
+    const credit = document.createElement("span");
+    const button = document.createElement("button");
+    name.textContent = title;
+    credit.textContent = artist;
+    button.type = "button";
+    button.className = "request";
+    button.textContent = "Send request";
+    button.setAttribute("aria-label", "Send request for " + title + " by " + artist);
+    info.append(name, credit);
+    row.append(info, button);
+    return row;
+  }));
+}
+
+["All tracks", ...categories.map(({ name }) => name)].forEach((name, position) => {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.textContent = name;
+  button.addEventListener("click", () => selectCategory(position - 1));
+  categoryNav.append(button);
+});
+playlistSelect.addEventListener("change", updateScope);
+search.addEventListener("input", () => { limit = batch; render(); });
+reset.addEventListener("click", () => { selectCategory(-1); search.focus(); });
+more.addEventListener("click", () => { limit += batch; render(); });
+selectCategory(-1);
