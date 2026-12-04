@@ -663,3 +663,30 @@
 
 .live-requests__status--pending { color: #ffcf8c; background: #462e19; }
 .live-requests__status--played { color: #a0e7b5; background: #1d392c; }
+
+
+.live-requests__sign-in {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 10px;
+}
+
+.live-requests__sign-in label {
+  display: grid;
+  flex: 1 1 175px;
+  gap: 4px;
+  font-size: .9rem;
+}
+
+.live-requests__sign-in input {
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--color-border, #66465d);
+  border-radius: 8px;
+  background: var(--color-surface, #221923);
+  color: inherit;
+  font: inherit;
+  font-size: 1rem;
+}

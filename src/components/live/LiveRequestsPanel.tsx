@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { ChevronRight, Music2 } from "lucide-react";
+import { signInWithPassword } from "../../api/supabaseAuth";
 import { isSupabaseConfigured, supabase } from "../../api/supabaseClient";
 
 type RequestStatus = "pending" | "played";
@@ -15,14 +16,24 @@ export default function LiveRequestsPanel() {
   const [requests, setRequests] = useState<GuestRequest[]>([]);
   const [connected, setConnected] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [showSignIn, setShowSignIn] = useState(false);
   const [message, setMessage] = useState("Connect to load guest requests.");
 
-  async function refresh() {
+  async function refresh(credentials?: { email: string; password: string }) {
     setBusy(true);
     try {
       if (!isSupabaseConfigured()) throw new Error("Supabase is not configured.");
-      const { data: { user } } = await supabase.auth.getUser();
-      if (!user) throw new Error("Sign in to Supabase from Cloud Sync first.");
+      if (credentials) await signInWithPassword(credentials.email, credentials.password);
+      const { data: { user }, error: authError } = await supabase.auth.getUser();
+      if (!user) {
+        if (authError && authError.name !== "AuthSessionMissingError") throw authError;
+        setConnected(false);
+        setRequests([]);
+        setShowSignIn(true);
+        setMessage("Sign in with your DJ account to connect.");
+        return;
+      }
+      setShowSignIn(false);
       const access = await supabase.from("dj_request_operators").select("user_id")
         .eq("user_id", user.id).maybeSingle();
       if (access.error) throw access.error;
@@ -68,12 +79,32 @@ export default function LiveRequestsPanel() {
       </summary>
       <div className="live-requests__body">
         <div className="live-requests__actions">
-          <button type="button" disabled={busy || connected} onClick={() => void refresh()}>
-            {connected ? "Connected" : "Connect"}
-          </button>
+          {!showSignIn && (
+            <button type="button" disabled={busy || connected} onClick={() => void refresh()}>
+              {connected ? "Connected" : "Connect"}
+            </button>
+          )}
           <button type="button" disabled={busy || !connected} onClick={() => void refresh()}>Refresh</button>
           <a href={catalogUrl} target="_blank" rel="noopener">Open guest catalog</a>
         </div>
+        {showSignIn && (
+          <form className="live-requests__sign-in" onSubmit={(event) => {
+            event.preventDefault();
+            if (busy) return;
+            const form = new FormData(event.currentTarget);
+            void refresh({ email: String(form.get("email")), password: String(form.get("password")) });
+          }}>
+            <label>Email<input name="email" type="email" autoComplete="username" required /></label>
+            <label>Password<input name="password" type="password" autoComplete="current-password" required /></label>
+            <div className="live-requests__actions">
+              <button disabled={busy}>Connect</button>
+              <button type="button" disabled={busy} onClick={() => {
+                setShowSignIn(false);
+                setMessage("Connect to load guest requests.");
+              }}>Cancel</button>
+            </div>
+          </form>
+        )}
         <p role="status">{busy ? "Updating requests…" : message}</p>
         {requests.length > 0 && (
           <ul className="live-requests__list">
