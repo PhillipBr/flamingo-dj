@@ -11,6 +11,66 @@ const empty = document.querySelector("#empty");
 const heading = document.querySelector("#heading");
 const count = document.querySelector("#count");
 const confirmation = document.querySelector("#confirmation");
+const feedback = document.querySelector("#request-feedback");
+const send = confirmation.querySelector('[value="send"]');
+const cancel = confirmation.querySelector('[value="cancel"]');
+const catalogFeedback = document.createElement("p");
+catalogFeedback.setAttribute("role", "status");
+list.before(catalogFeedback);
+catalogFeedback.hidden = true;
+let selectedRequest;
+let guestId;
+
+function getGuestId() {
+  if (!guestId) {
+    try {
+      guestId = localStorage.getItem("flamingo-guest-id") || crypto.randomUUID();
+      localStorage.setItem("flamingo-guest-id", guestId);
+    } catch {
+      guestId ||= crypto.randomUUID();
+    }
+  }
+  return guestId;
+}
+
+confirmation.addEventListener("cancel", (event) => {
+  if (send.disabled) event.preventDefault();
+});
+confirmation.querySelector("form").addEventListener("submit", async (event) => {
+  if (event.submitter !== send) return;
+  event.preventDefault();
+  if (!selectedRequest || send.disabled) return;
+  send.disabled = true;
+  cancel.disabled = true;
+  feedback.textContent = "Sending…";
+  try {
+    const config = await fetch("./config.json", { signal: AbortSignal.timeout(10000) });
+    if (!config.ok) throw new Error("Missing configuration");
+    const { url, key } = await config.json();
+    if (!url || !key) throw new Error("Missing configuration");
+    const reply = await fetch(url.replace(/\/$/, "") + "/rest/v1/rpc/submit_dj_guest_request", {
+      method: "POST",
+      headers: { apikey: key, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        p_song_id: selectedRequest.id,
+        p_title: selectedRequest.title,
+        p_artist: selectedRequest.artist,
+        p_guest_id: getGuestId(),
+      }),
+      signal: AbortSignal.timeout(10000),
+    });
+    if (!reply.ok) throw new Error("Request failed");
+    catalogFeedback.textContent = "Request sent: " + selectedRequest.title;
+    catalogFeedback.hidden = false;
+    confirmation.close("send");
+  } catch {
+    feedback.textContent = "Could not send the request. Please try again.";
+  } finally {
+    send.disabled = false;
+    cancel.disabled = false;
+  }
+});
+
 const confirmSong = document.querySelector("#confirm-song");
 const confirmArtist = document.querySelector("#confirm-artist");
 const confirmCover = document.querySelector("#confirm-cover");
@@ -81,7 +141,7 @@ function render() {
   empty.hidden = matches.length > 0;
   reset.hidden = matches.length > 0 || categoryIndex === -1;
   more.hidden = matches.length <= limit;
-  list.replaceChildren(...matches.slice(0, limit).map(({ title, artist, identity, artwork }) => {
+  list.replaceChildren(...matches.slice(0, limit).map(({ id, title, artist, identity, artwork }) => {
     const row = document.createElement("li");
     const info = document.createElement("button");
     const name = document.createElement("strong");
@@ -100,6 +160,8 @@ function render() {
     button.addEventListener("click", (event) => {
       event.stopPropagation();
       selectTrack(identity);
+      selectedRequest = { id, title, artist };
+      feedback.textContent = "";
       confirmSong.textContent = title;
       confirmArtist.textContent = artist;
       confirmCover.hidden = !artwork;

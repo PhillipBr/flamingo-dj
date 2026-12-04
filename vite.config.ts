@@ -3,6 +3,7 @@ import path from "node:path";
 
 import {
   defineConfig,
+  loadEnv,
   type Plugin,
 } from "vite";
 
@@ -489,10 +490,34 @@ function playlistDiskPlugin():
 }
 
 
+function guestRequestsConfig(): Plugin {
+  let configJson: string;
+  return {
+    name: "flamingo-guest-requests-config",
+    configResolved(config) {
+      const env = loadEnv(config.mode, config.envDir, "VITE_");
+      configJson = JSON.stringify({
+        url: env.VITE_SUPABASE_URL ?? "",
+        key: env.VITE_SUPABASE_ANON_KEY ?? "",
+      });
+    },
+    configureServer(server) {
+      server.middlewares.use("/requests/config.json", (_req, res) => {
+        res.setHeader("Content-Type", "application/json");
+        res.end(configJson);
+      });
+    },
+    generateBundle() {
+      this.emitFile({ type: "asset", fileName: "requests/config.json", source: configJson });
+    },
+  };
+}
+
 export default defineConfig({
   base: process.env.VITE_BASE_PATH || "/",
   plugins: [
     react(),
+    guestRequestsConfig(),
 
     /*
      * Keeps UI-created playlists on disk.

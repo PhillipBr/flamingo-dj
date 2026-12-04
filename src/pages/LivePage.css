@@ -616,3 +616,50 @@
 .live-requests__body p {
   margin: 0;
 }
+
+
+.live-requests__body {
+  display: grid;
+  justify-content: stretch;
+}
+
+.live-requests__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.live-requests__actions button {
+  min-height: 44px;
+  padding: 5px 10px;
+  border: 1px solid var(--color-border, #66465d);
+  border-radius: 8px;
+  background: var(--color-surface, #221923);
+  color: inherit;
+}
+
+.live-requests__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.live-requests__list li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  border-top: 1px solid var(--color-border, #66465d);
+}
+
+.live-requests__status {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: .85rem;
+}
+
+.live-requests__status--pending { color: #ffcf8c; background: #462e19; }
+.live-requests__status--played { color: #a0e7b5; background: #1d392c; }
