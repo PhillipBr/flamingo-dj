@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { getCategoryTrackIds, getPlaylistCategories } from "../data/playlistCategories";
-import { loadTracks } from "../storage/trackStorage";
+import { loadTracks } from "../utils/trackStorage";
 import { loadPlaylists } from "../utils/playlistStorage";
 
 const pageSize = 50;

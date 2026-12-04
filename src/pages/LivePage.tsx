@@ -402,38 +402,22 @@ export default function LivePage() {
       );
   }, []);
 
-  const trackById =
-    useMemo(
-      () =>
-        new Map(
-          tracks.map(
-            (track) => [
-              track.id,
-              track,
-            ],
-          ),
-        ),
-      [tracks],
-    );
+  const hasSet = currentSet.items.length > 0;
+  const needsTrackLookup = hasSet || session.playedTrackIds.length > 0;
+  const trackById = useMemo(
+    () => new Map((needsTrackLookup ? tracks : []).map((track) => [track.id, track])),
+    [needsTrackLookup, tracks],
+  );
 
-  const sourceMap =
-    useMemo(
-      () =>
-        buildLibraryTrackSourceMap(
-          playlists,
-        ),
-      [playlists],
-    );
+  const sourceMap = useMemo(
+    () => hasSet ? buildLibraryTrackSourceMap(playlists) : new Map(),
+    [hasSet, playlists],
+  );
 
-  const libraryCoverage =
-    useMemo(
-      () =>
-        getLibraryCoverage(
-          tracks,
-          sourceMap,
-        ),
-      [sourceMap, tracks],
-    );
+  const libraryCoverage = useMemo(
+    () => getLibraryCoverage(hasSet ? tracks : [], sourceMap),
+    [hasSet, sourceMap, tracks],
+  );
 
   const setTracks =
     useMemo(

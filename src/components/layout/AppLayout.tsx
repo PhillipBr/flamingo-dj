@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import {
   Outlet,
 } from "react-router-dom";
@@ -18,7 +19,9 @@ export default function AppLayout() {
         <Topbar />
 
         <main className="app-content">
-          <Outlet />
+          <Suspense fallback={<p className="page" role="status">Loading…</p>}>
+            <Outlet />
+          </Suspense>
         </main>
       </div>
     </div>

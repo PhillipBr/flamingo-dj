@@ -1,3 +1,4 @@
+import { lazy } from "react";
 import {
   Route,
   Routes,
@@ -7,10 +8,10 @@ import AppLayout from "./components/layout/AppLayout";
 
 import DashboardPage from "./pages/DashboardPage";
 import LivePage from "./pages/LivePage";
-import PlaylistDetailPage from "./pages/PlaylistDetailPage";
-import PlaylistCategoryPage from "./pages/PlaylistCategoryPage";
-import PlaylistsPage from "./pages/PlaylistsPage";
-import TracksPage from "./pages/TracksPage";
+const PlaylistDetailPage = lazy(() => import("./pages/PlaylistDetailPage"));
+const PlaylistCategoryPage = lazy(() => import("./pages/PlaylistCategoryPage"));
+const PlaylistsPage = lazy(() => import("./pages/PlaylistsPage"));
+const TracksPage = lazy(() => import("./pages/TracksPage"));
 
 export default function App() {
   return (
