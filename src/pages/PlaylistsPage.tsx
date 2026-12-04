@@ -1,4 +1,5 @@
 import {
+  ChevronRight,
   Clock3,
   ListMusic,
   Plus,
@@ -15,7 +16,7 @@ import {
   Link,
 } from "react-router-dom";
 
-import { getCategoryTrackIds, getPlaylistCategories } from "../data/playlistCategories";
+import { getPlaylistCategories } from "../data/playlistCategories";
 
 import PlaylistActionsMenu from "../components/playlists/PlaylistActionsMenu";
 import PlaylistFormModal from "../components/playlists/PlaylistFormModal";
@@ -418,19 +419,25 @@ export default function PlaylistsPage() {
             {categories.map((category) => (
               <div className="playlist-category" key={category.id}>
                 <details>
-                  <summary>{category.name} <small>({category.playlists.length})</small></summary>
+                  <summary>
+                    <ChevronRight className="playlist-category__chevron" size={18} aria-hidden="true" />
+                    <span>{category.name}</span>
+                  </summary>
                   <ul>
                     {category.playlists.map((playlist) => (
                       <li key={playlist.id}>
-                        <Link to={"/playlists/" + encodeURIComponent(playlist.id)}>{playlist.name}</Link>
+                        <ListMusic className="playlist-category__icon" size={18} aria-hidden="true" />
+                        <strong>{playlist.name}</strong>
+                        <Link className="playlist-open-button" aria-label={"Open " + playlist.name}
+                          to={"/playlists/" + encodeURIComponent(playlist.id)}>Open</Link>
                       </li>
                     ))}
                   </ul>
                 </details>
-                <Link className="primary-button playlist-category__open"
+                <Link className="playlist-open-button playlist-open-button--category"
                   aria-label={"Open all " + category.name + " tracks"}
                   to={"/playlists/category/" + category.id}>
-                  Open all <small>({getCategoryTrackIds(category.playlists).length})</small>
+                  Open
                 </Link>
               </div>
             ))}
@@ -523,6 +530,9 @@ export default function PlaylistsPage() {
                         }
                       </span>
                     </Link>
+
+                    <Link className="playlist-open-button" aria-label={"Open " + playlist.name}
+                      to={"/playlists/" + encodeURIComponent(playlist.id)}>Open</Link>
 
                     <PlaylistActionsMenu
                       onEdit={() =>
