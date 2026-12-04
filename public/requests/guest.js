@@ -10,6 +10,8 @@ const reset = document.querySelector("#reset");
 const empty = document.querySelector("#empty");
 const heading = document.querySelector("#heading");
 const count = document.querySelector("#count");
+const confirmation = document.querySelector("#confirmation");
+const confirmTrack = document.querySelector("#confirm-track");
 const normalize = (value) => value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 const trackIdentity = (value) => normalize(value).replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const ranked = Object.entries(tracks).map(([id, [title, artist, popularity]]) => ({
@@ -23,6 +25,16 @@ const batch = 40;
 let categoryIndex = -1;
 let limit = batch;
 let activeIds;
+let selectedIdentity;
+
+function selectTrack(identity) {
+  selectedIdentity = identity;
+  for (const row of list.children) {
+    const selected = row.dataset.track === identity;
+    row.classList.toggle("selected", selected);
+    row.querySelector(".track-selection").setAttribute("aria-pressed", String(selected));
+  }
+}
 
 function selectCategory(index) {
   categoryIndex = index;
@@ -66,22 +78,33 @@ function render() {
   empty.hidden = matches.length > 0;
   reset.hidden = matches.length > 0 || categoryIndex === -1;
   more.hidden = matches.length <= limit;
-  list.replaceChildren(...matches.slice(0, limit).map(({ title, artist }) => {
+  list.replaceChildren(...matches.slice(0, limit).map(({ title, artist, identity }) => {
     const row = document.createElement("li");
-    const info = document.createElement("div");
+    const info = document.createElement("button");
     const name = document.createElement("strong");
     const credit = document.createElement("span");
     const button = document.createElement("button");
     name.textContent = title;
     credit.textContent = artist;
+    row.dataset.track = identity;
+    row.addEventListener("click", () => selectTrack(identity));
+    info.type = "button";
+    info.className = "track-selection";
     button.type = "button";
     button.className = "request";
     button.textContent = "Send request";
     button.setAttribute("aria-label", "Send request for " + title + " by " + artist);
+    button.addEventListener("click", (event) => {
+      event.stopPropagation();
+      selectTrack(identity);
+      confirmTrack.textContent = title + " — " + artist;
+      confirmation.showModal();
+    });
     info.append(name, credit);
     row.append(info, button);
     return row;
   }));
+  selectTrack(selectedIdentity);
 }
 
 ["All tracks", ...categories.map(({ name }) => name)].forEach((name, position) => {

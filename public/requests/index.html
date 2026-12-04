@@ -10,6 +10,15 @@
 #tracks strong { font-size: .9rem; line-height: 1.25; }
 #tracks li span { font-size: .8125rem; line-height: 1.25; }
 .request { min-height: 44px; padding: 0 7px; font-size: .8125rem; }
+#tracks li { cursor: pointer; }
+#tracks li.selected { background: #422339; box-shadow: inset 3px 0 #ff92bf; }
+.track-selection { min-width: 0; min-height: 44px; padding: 0; border: 0; background: transparent; text-align: left; }
+dialog { width: min(420px, calc(100% - 36px)); max-height: 85dvh; padding: 22px; border: 1px solid #6c3b58; border-radius: 16px; background: #261b27; color: #fff4fb; }
+dialog::backdrop { background: rgb(14 8 14 / 75%); }
+dialog p { margin: 12px 0 20px; overflow-wrap: anywhere; }
+dialog form { display: flex; justify-content: flex-end; gap: 10px; }
+dialog button { min-height: 44px; padding: 0 16px; border: 1px solid #6c3b58; border-radius: 9px; background: #322232; }
+dialog .request { padding: 0 16px; background: #f591b9; }
 </style>
 <main>
  <header class="hero">
@@ -26,6 +35,14 @@
  <button id="reset" class="more" type="button" hidden>Search all tracks</button>
  <button id="more" class="more" type="button" hidden>Show more tracks</button>
 </main>
+<dialog id="confirmation" aria-labelledby="confirm-title" aria-describedby="confirm-track">
+ <h2 id="confirm-title">Request this song?</h2>
+ <p id="confirm-track"></p>
+ <form method="dialog">
+  <button value="cancel" autofocus>Cancel</button>
+  <button class="request" value="send">Send</button>
+ </form>
+</dialog>
 <script src="catalog.js"></script>
-<script src="guest.js?v=2"></script>
+<script src="guest.js?v=3"></script>
 </html>
