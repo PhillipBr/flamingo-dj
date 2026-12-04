@@ -11,8 +11,11 @@ const empty = document.querySelector("#empty");
 const heading = document.querySelector("#heading");
 const count = document.querySelector("#count");
 const normalize = (value) => value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+const trackIdentity = (value) => normalize(value).replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const ranked = Object.entries(tracks).map(([id, [title, artist, popularity]]) => ({
-  id, title, artist, popularity, search: normalize(title + " " + artist),
+  id, title, artist, popularity,
+  identity: JSON.stringify([trackIdentity(title), trackIdentity(artist)]),
+  search: normalize(title + " " + artist),
 })).sort((first, second) =>
   second.popularity - first.popularity || first.title.localeCompare(second.title)
 );
@@ -46,9 +49,16 @@ function updateScope() {
 
 function render() {
   const terms = normalize(search.value).trim().split(/\s+/).filter(Boolean);
-  const matches = ranked.filter((track) =>
-    (!activeIds || activeIds.has(track.id)) && terms.every((term) => track.search.includes(term))
-  );
+  const seen = new Set();
+  const matches = ranked.filter((track) => {
+    if ((activeIds && !activeIds.has(track.id)) ||
+        !terms.every((term) => track.search.includes(term)) ||
+        seen.has(track.identity)) {
+      return false;
+    }
+    seen.add(track.identity);
+    return true;
+  });
   const playlist = playlists[playlistSelect.value];
   heading.textContent = playlist?.name ?? categories[categoryIndex]?.name ?? (terms.length ? "Search results" : "Popular tracks");
   count.textContent = matches.length.toLocaleString() + (matches.length === 1 ? " track" : " tracks");
