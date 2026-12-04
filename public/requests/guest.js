@@ -11,11 +11,14 @@ const empty = document.querySelector("#empty");
 const heading = document.querySelector("#heading");
 const count = document.querySelector("#count");
 const confirmation = document.querySelector("#confirmation");
-const confirmTrack = document.querySelector("#confirm-track");
+const confirmSong = document.querySelector("#confirm-song");
+const confirmArtist = document.querySelector("#confirm-artist");
+const confirmCover = document.querySelector("#confirm-cover");
+confirmCover.addEventListener("error", () => { confirmCover.hidden = true; });
 const normalize = (value) => value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 const trackIdentity = (value) => normalize(value).replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-const ranked = Object.entries(tracks).map(([id, [title, artist, popularity]]) => ({
-  id, title, artist, popularity,
+const ranked = Object.entries(tracks).map(([id, [title, artist, popularity, artwork]]) => ({
+  id, title, artist, popularity, artwork,
   identity: JSON.stringify([trackIdentity(title), trackIdentity(artist)]),
   search: normalize(title + " " + artist),
 })).sort((first, second) =>
@@ -78,7 +81,7 @@ function render() {
   empty.hidden = matches.length > 0;
   reset.hidden = matches.length > 0 || categoryIndex === -1;
   more.hidden = matches.length <= limit;
-  list.replaceChildren(...matches.slice(0, limit).map(({ title, artist, identity }) => {
+  list.replaceChildren(...matches.slice(0, limit).map(({ title, artist, identity, artwork }) => {
     const row = document.createElement("li");
     const info = document.createElement("button");
     const name = document.createElement("strong");
@@ -97,7 +100,11 @@ function render() {
     button.addEventListener("click", (event) => {
       event.stopPropagation();
       selectTrack(identity);
-      confirmTrack.textContent = title + " — " + artist;
+      confirmSong.textContent = title;
+      confirmArtist.textContent = artist;
+      confirmCover.hidden = !artwork;
+      if (artwork) confirmCover.src = artwork;
+      else confirmCover.removeAttribute("src");
       confirmation.showModal();
     });
     info.append(name, credit);
