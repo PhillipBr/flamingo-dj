@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { getCategoryTrackIds, getPlaylistCategories } from "../data/playlistCategories";
+import { getCamelotKey } from "../utils/camelot";
 import { loadTracks } from "../utils/trackStorage";
 import { loadPlaylists } from "../utils/playlistStorage";
 
@@ -8,6 +9,11 @@ const pageSize = 50;
 
 function searchKey(value: string) {
   return value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+}
+
+function formatDuration(seconds: number) {
+  const total = Math.max(0, Math.round(seconds));
+  return Math.floor(total / 60) + ":" + String(total % 60).padStart(2, "0");
 }
 
 export default function PlaylistCategoryPage() {
@@ -53,12 +59,42 @@ export default function PlaylistCategoryPage() {
           </div>
           <span className="playlists-count">{matching.length} tracks</span>
         </div>
-        <ul className="playlists-list playlist-category__tracks">
-          {matching.slice(page * pageSize, (page + 1) * pageSize).map((track) => (
-            <li key={track.id}><strong>{track.title}</strong><span>{track.artist}</span></li>
-          ))}
-          {matching.length === 0 && <li>No tracks found.</li>}
-        </ul>
+        {matching.length ? (
+          <div className="playlists-list playlist-category__tracks"
+            role="region" aria-label={category.name + " track data"} tabIndex={0}>
+            <table className="playlist-category__table">
+              <thead>
+                <tr>
+                  <th scope="col">Title / Artist</th>
+                  <th scope="col">BPM</th>
+                  <th scope="col" aria-sort="descending">Popularity</th>
+                  <th scope="col">Key</th>
+                  <th scope="col">Camelot</th>
+                  <th scope="col">Energy</th>
+                  <th scope="col">Duration</th>
+                  <th scope="col">Release date</th>
+                </tr>
+              </thead>
+              <tbody>
+                {matching.slice(page * pageSize, (page + 1) * pageSize).map((track) => (
+                  <tr key={track.id}>
+                    <th scope="row">
+                      <strong>{track.title}</strong>
+                      <span className="playlist-category__artist">{track.artist}</span>
+                    </th>
+                    <td>{track.tempo ?? "—"}</td>
+                    <td><span className="playlist-category__popularity">{track.spotifyPopularity ?? "—"}</span></td>
+                    <td>{track.musicalKey ?? "—"}</td>
+                    <td>{getCamelotKey(track.musicalKey)}</td>
+                    <td>{track.energy ?? "—"}</td>
+                    <td>{track.durationSeconds == null ? "—" : formatDuration(track.durationSeconds)}</td>
+                    <td>{track.releaseDate ?? "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : <p className="playlists-empty">No tracks found.</p>}
         {matching.length > pageSize && (
           <nav className="playlist-category__links" aria-label="Track pages">
             <button type="button" disabled={page === 0} onClick={() => setPage(page - 1)}>Previous</button>

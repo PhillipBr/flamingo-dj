@@ -1055,13 +1055,48 @@
 }
 
 .playlist-category__tracks {
-  padding: 0;
-  list-style: none;
+  overflow-x: auto;
 }
 
-.playlist-category__tracks li {
-  display: grid;
-  gap: 4px;
-  padding: 10px 14px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+.playlist-category__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.playlist-category__table th,
+.playlist-category__table td {
+  padding: 9px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.playlist-category__table thead {
+  background: rgba(255, 255, 255, .04);
+}
+
+.playlist-category__table th[scope="row"] {
+  min-width: 156px;
+  width: 44%;
+}
+
+.playlist-category__table td,
+.playlist-category__table thead th {
+  white-space: nowrap;
+}
+
+.playlist-category__artist {
+  display: block;
+  margin-top: 3px;
+  color: var(--color-text-muted, #a9a5b2);
+  font-size: .875rem;
+  font-weight: 400;
+}
+
+.playlist-category__popularity {
+  display: inline-block;
+  padding: 3px 7px;
+  border-radius: 6px;
+  background: rgba(255, 189, 73, .15);
+  color: #ffd06f;
 }
