@@ -27,6 +27,12 @@ dialog .request { min-height: 48px; background: #f591b9; font-size: 1rem; }
 .request-receipt { max-width: 420px; margin: 15vh auto 0; padding: 24px; border: 1px solid #6c3b58; border-radius: 16px; background: #261b27; }
 .request-receipt p { overflow-wrap: anywhere; }
 #close-hint { color: #e1c4d3; }
+.manual-request { margin: 12px 0; padding: 0 12px; border: 1px solid #51364b; border-radius: 11px; background: #221923; }
+.manual-request summary { padding: 12px 0; min-height: 44px; cursor: pointer; color: #ffb7d3; }
+.manual-request form { display: grid; gap: 10px; padding: 0 0 12px; }
+.manual-request label { display: grid; gap: 4px; }
+.manual-request input { width: 100%; min-height: 44px; padding: 8px 10px; border: 1px solid #6c3b58; border-radius: 9px; color: inherit; background: #141016; font: inherit; }
+.manual-request .request { justify-self: start; padding-inline: 12px; }
 </style>
 <main id="catalog">
  <header class="hero">
@@ -38,8 +44,17 @@ dialog .request { min-height: 48px; background: #f591b9; font-size: 1rem; }
  <nav class="categories" id="categories" aria-label="Music categories"></nav>
  <select id="playlists" aria-label="Choose a playlist" hidden></select>
  <header class="results"><h2 id="heading">Popular tracks</h2><span id="count" role="status"></span></header>
- <ul id="tracks" hidden></ul>
  <p id="empty" class="empty" hidden>No tracks found.</p>
+ <details id="manual-request" class="manual-request">
+  <summary>Can’t find your song?</summary>
+  <form id="manual-form">
+   <label>Song title <input id="manual-title" name="title" required maxlength="200"></label>
+   <label>Artist (optional) <input name="artist" maxlength="200"></label>
+   <button type="submit" class="request">Send request</button>
+   <p id="manual-error" role="status" hidden></p>
+  </form>
+ </details>
+ <ul id="tracks" hidden></ul>
  <button id="reset" class="more" type="button" hidden>Search all tracks</button>
  <button id="more" class="more" type="button" hidden>Show more tracks</button>
 </main>
@@ -70,5 +85,5 @@ dialog .request { min-height: 48px; background: #f591b9; font-size: 1rem; }
  </form>
 </dialog>
 <script src="catalog.js?v=2"></script>
-<script src="guest.js?v=6"></script>
+<script src="guest.js?v=7"></script>
 </html>

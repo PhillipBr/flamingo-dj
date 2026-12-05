@@ -138,6 +138,9 @@ export default function LiveRequestsPanel({ tracks }: { tracks: Track[] }) {
                       <th scope="row">
                         <strong>{track?.title ?? request.title}</strong>
                         <span className="live-requests__artist">{track?.artist ?? request.artist}</span>
+                        {request.song_id.startsWith("text:") && (
+                          <span className="live-requests__status live-requests__status--pending">Outside catalog</span>
+                        )}
                       </th>
                       <td>{track?.tempo ?? "—"}</td>
                       <td><span className="live-requests__popularity">{track?.spotifyPopularity ?? "—"}</span></td>

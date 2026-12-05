@@ -60,14 +60,14 @@ confirmation.querySelector("form").addEventListener("submit", async (event) => {
       body: JSON.stringify({
         p_song_id: selectedRequest.id,
         p_title: selectedRequest.title,
-        p_artist: selectedRequest.artist,
+        p_artist: selectedRequest.artist || "Unknown artist",
         p_guest_id: getGuestId(),
       }),
       signal: AbortSignal.timeout(10000),
     });
     if (!reply.ok) throw new Error("Request failed");
     confirmation.close("send");
-    receiptTrack.textContent = selectedRequest.title + " — " + selectedRequest.artist;
+    receiptTrack.textContent = [selectedRequest.title, selectedRequest.artist].filter(Boolean).join(" — ");
     catalog.hidden = true;
     receipt.hidden = false;
     receiptTitle.focus();
@@ -86,6 +86,54 @@ const confirmCover = document.querySelector("#confirm-cover");
 confirmCover.addEventListener("error", () => { confirmCover.hidden = true; });
 const normalize = (value) => value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 const trackIdentity = (value) => normalize(value).replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+const manualRequest = document.querySelector("#manual-request");
+const manualForm = document.querySelector("#manual-form");
+const manualTitle = document.querySelector("#manual-title");
+const manualError = document.querySelector("#manual-error");
+manualRequest.addEventListener("toggle", () => {
+  if (manualRequest.open && !manualTitle.value.trim()) {
+    manualTitle.value = search.value.trim().slice(0, manualTitle.maxLength);
+  }
+});
+
+function confirmRequest({ id, title, artist, artwork }) {
+  selectedRequest = { id, title, artist };
+  feedback.textContent = "";
+  confirmSong.textContent = title;
+  confirmArtist.textContent = artist;
+  confirmCover.hidden = !artwork;
+  if (artwork) confirmCover.src = artwork;
+  else confirmCover.removeAttribute("src");
+  confirmation.showModal();
+}
+
+manualForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const fields = new FormData(manualForm);
+  const title = String(fields.get("title")).trim();
+  const artist = String(fields.get("artist")).trim();
+  if (!title) {
+    manualTitle.value = "";
+    manualTitle.reportValidity();
+    return;
+  }
+  const button = event.submitter;
+  if (button.disabled) return;
+  button.disabled = true;
+  manualError.hidden = true;
+  try {
+    const identity = JSON.stringify([title, artist].map((value) => normalize(value).replace(/\s+/g, " ")));
+    const hash = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(identity));
+    const token = Array.from(new Uint8Array(hash, 0, 16), byte => byte.toString(16).padStart(2, "0")).join("");
+    selectTrack(undefined);
+    confirmRequest({ id: "text:" + token, title, artist });
+  } catch {
+    manualError.textContent = "Could not prepare the request. Please try again.";
+    manualError.hidden = false;
+  } finally {
+    button.disabled = false;
+  }
+});
 const ranked = Object.entries(tracks).map(([id, [title, artist, popularity, artwork]]) => ({
   id, title, artist, popularity, artwork,
   identity: JSON.stringify([trackIdentity(title), trackIdentity(artist)]),
@@ -169,14 +217,7 @@ function render() {
     button.addEventListener("click", (event) => {
       event.stopPropagation();
       selectTrack(identity);
-      selectedRequest = { id, title, artist };
-      feedback.textContent = "";
-      confirmSong.textContent = title;
-      confirmArtist.textContent = artist;
-      confirmCover.hidden = !artwork;
-      if (artwork) confirmCover.src = artwork;
-      else confirmCover.removeAttribute("src");
-      confirmation.showModal();
+      confirmRequest({ id, title, artist, artwork });
     });
     info.append(name, credit);
     row.append(info, button);
