@@ -70,3 +70,5 @@ body.tracks-table--resizing,body.tracks-table--resizing *{cursor:col-resize!impo
 /* Live session: played tracks */
 .tracks-table__row--played { background-color: rgba(30, 170, 105, .13) !important; }
 .tracks-table__row--played td { border-bottom-color: rgba(30, 170, 105, .24); }
+
+.tracks-table-wrapper.tracks-table-wrapper--virtual { max-height: min(65dvh, 720px); }

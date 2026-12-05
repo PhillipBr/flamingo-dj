@@ -27,6 +27,7 @@ import CopyMoveTracksModal, {
 
 const SpotifyPlaylistSyncPanel = lazy(() => import("../components/spotify/SpotifyPlaylistSyncPanel"));
 
+import { getCategoryTrackIds, getPlaylistCategories } from "../data/playlistCategories";
 import playlistSpotifyLinks from "../data/JSON/config/playlist-spotify-links.json";
 
 import {
@@ -213,16 +214,44 @@ function loadTrackFilters(): TrackFilters {
 }
 
 
-export default function PlaylistDetailPage() {
-  const { playlistId } =
-    useParams();
+export default function PlaylistDetailRoute() {
+  const { playlistId, categoryId } = useParams();
+  return <PlaylistDetailPage key={categoryId ? "category:" + categoryId : playlistId}
+    routePlaylistId={playlistId} categoryId={categoryId} />;
+}
+
+function PlaylistDetailPage({ routePlaylistId, categoryId }: {
+  routePlaylistId?: string;
+  categoryId?: string;
+}) {
+  const categoryPlaylistId = categoryId ? "/category/" + categoryId : undefined;
+  const playlistId = categoryPlaylistId ?? routePlaylistId;
+  const [{ category, initialPlaylists }] = useState(() => {
+    const saved = loadPlaylists();
+    const category = categoryId
+      ? getPlaylistCategories(saved).find(({ id }) => id === categoryId)
+      : undefined;
+    if (!category || !categoryPlaylistId) return { category, initialPlaylists: saved };
+
+    const members = category.playlists.map((member) => {
+      const localIds = loadPlaylistSyncLocal(member.id)?.trackIds;
+      return localIds?.length ? { ...member, trackIds: localIds } : member;
+    });
+    const combined: Playlist = {
+      id: categoryPlaylistId,
+      name: category.name,
+      description: "All tracks from the playlists in this category.",
+      category: "Category",
+      trackIds: getCategoryTrackIds(members),
+      updatedAt: "",
+    };
+    return { category, initialPlaylists: [...saved, combined] };
+  });
 
   const [
     playlists,
     setPlaylists,
-  ] = useState<Playlist[]>(
-    loadPlaylists,
-  );
+  ] = useState<Playlist[]>(initialPlaylists);
 
   const [
     tracks,
@@ -270,7 +299,7 @@ export default function PlaylistDetailPage() {
     const suggestedName = `LIVE SESSION ${new Date().toISOString().slice(0, 10)}`;
     const name = window.prompt("Playlist name for this Live Session:", suggestedName)?.trim();
     if (!name) return;
-    const existing = playlists.find((item) => item.name.toLowerCase() === name.toLowerCase());
+    const existing = playlists.find((item) => item.id !== categoryPlaylistId && item.name.toLowerCase() === name.toLowerCase());
     if (existing && !window.confirm(`Replace existing playlist "${existing.name}" with ${ids.length} tracks?`)) return;
     const nextPlaylist: Playlist = {
       id: existing?.id ?? `live-session-${Date.now()}`,
@@ -543,7 +572,7 @@ export default function PlaylistDetailPage() {
    */
   useEffect(() => {
     if (
-      !playlistId
+      !playlistId || categoryPlaylistId
     ) {
       return;
     }
@@ -566,7 +595,7 @@ export default function PlaylistDetailPage() {
 
     const local = loadPlaylistSyncLocal(playlistId);
     if (local) applyTrackIds(local.trackIds);
-  }, [playlistId]);
+  }, [categoryPlaylistId, playlistId]);
 
   const isGeneratedPlaylist =
     useMemo(() => {
@@ -762,10 +791,10 @@ export default function PlaylistDetailPage() {
   ]);
 
   useEffect(() => {
-    savePlaylists(
-      playlists,
-    );
-  }, [playlists]);
+    savePlaylists(categoryPlaylistId
+      ? playlists.filter(({ id }) => id !== categoryPlaylistId)
+      : playlists);
+  }, [categoryPlaylistId, playlists]);
 
   useEffect(() => {
     saveTracks(
@@ -2566,6 +2595,14 @@ export default function PlaylistDetailPage() {
           </div>
         </header>
 
+        {category && (
+          <nav className="playlist-category__links" aria-label="Subplaylists">
+            {category.playlists.map((member) => (
+              <Link key={member.id} to={"/playlists/" + encodeURIComponent(member.id)}>{member.name}</Link>
+            ))}
+          </nav>
+        )}
+
         <div className="flamingo-live-session" aria-label="DJ live session controls"
           style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: 8, marginBottom: 12 }}>
           <button type="button" onClick={() => setLiveSessionOpen((open) => !open)}>
@@ -2779,6 +2816,7 @@ export default function PlaylistDetailPage() {
 
         <TracksTable
           tracks={visibleTracks}
+          virtualizeRows={Boolean(category)}
           suspendHarmonicFilter={Boolean(searchTerm.trim())}
           requestedActiveTrackId={focusTrackId}
           onChooseSearchResult={searchTerm.trim() ? chooseTrackFromSearch : undefined}

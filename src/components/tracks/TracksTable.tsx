@@ -1,3 +1,4 @@
+import { useVirtualTrackRows } from "../../hooks/useVirtualTrackRows";
 import {
   ArrowDown,
   ArrowUp,
@@ -9,6 +10,7 @@ import {
 } from "lucide-react";
 import {
   useEffect,
+  useEffectEvent,
   useMemo,
   useRef,
   useState,
@@ -52,6 +54,7 @@ export type TrackSortField =
   | "dateAdded";
 export type TrackSortDirection = "asc" | "desc";
 type TracksTableProps = {
+  virtualizeRows?: boolean;
   tracks: Track[];
   suspendHarmonicFilter?: boolean;
   requestedActiveTrackId?: string | null;
@@ -598,6 +601,7 @@ function renderCell(
   }
 }
 export default function TracksTable({
+  virtualizeRows = false,
   tracks,
   requestedActiveTrackId,
   suspendHarmonicFilter = false,
@@ -1089,6 +1093,18 @@ export default function TracksTable({
   }, [harmonicVisibleTracks, keyboardMode, keyboardColumns, activeHeaderId,
       sortField, sortDirection, onSort, resetSortRequested, selectedTrackIds, onToggleTrackSelection, onTogglePlayed, onQuickMatch, onChooseSearchResult]);
 
+  const virtualRows = useVirtualTrackRows(
+    harmonicVisibleTracks, tableWrapperRef,
+    JSON.stringify([orderedVisibleColumns, columnWidths, isMobile, orientation]),
+    virtualizeRows,
+  );
+  const revealActiveTrack = useEffectEvent((id: string) => virtualRows.revealTrack(id));
+  const firstRow = virtualizeRows ? virtualRows.start : 0;
+  const renderedTracks = virtualizeRows
+    ? harmonicVisibleTracks.slice(firstRow, virtualRows.end)
+    : harmonicVisibleTracks;
+  const tableColumns = orderedVisibleColumns.length + 2;
+
   useEffect(() => {
     const wrapper = tableWrapperRef.current;
     if (!wrapper) return;
@@ -1096,12 +1112,14 @@ export default function TracksTable({
       const header = Array.from(wrapper.querySelectorAll<HTMLTableCellElement>("thead th[data-column]"))
         .find((element) => element.dataset.column === activeHeaderId);
       header?.scrollIntoView({ block: "nearest", inline: "nearest" });
+    } else if (virtualizeRows && activeTrackId) {
+      revealActiveTrack(activeTrackId);
     } else {
       const row = Array.from(wrapper.querySelectorAll<HTMLTableRowElement>("tbody tr[data-track-id]"))
         .find((element) => element.dataset.trackId === activeTrackId);
       row?.scrollIntoView({ block: "nearest", inline: "nearest" });
     }
-  }, [keyboardMode, activeHeaderId, activeTrackId, harmonicVisibleTracks]);
+  }, [keyboardMode, activeHeaderId, activeTrackId, harmonicVisibleTracks, virtualizeRows]);
 
   if (tracks.length === 0) {
     return (
@@ -1346,7 +1364,7 @@ export default function TracksTable({
       </div>
       <div
         ref={tableWrapperRef}
-        className="tracks-table-wrapper"
+        className={virtualizeRows ? "tracks-table-wrapper tracks-table-wrapper--virtual" : "tracks-table-wrapper"}
         tabIndex={0}
         aria-label="Tracks. Up and down navigate rows. H switches to headers. R restores original order."
         onMouseDownCapture={(event) => {
@@ -1469,7 +1487,10 @@ export default function TracksTable({
             </tr>
           </thead>
           <tbody>
-            {harmonicVisibleTracks.map((track, index) => {
+            {virtualizeRows && virtualRows.before > 0 && (
+              <tr aria-hidden="true"><td colSpan={tableColumns} style={{ height: virtualRows.before, padding: 0, border: 0 }} /></tr>
+            )}
+            {renderedTracks.map((track, index) => {
               const isSelected =
                 selectedTrackIdSet.has(track.id);
               return (
@@ -1542,7 +1563,7 @@ export default function TracksTable({
                     />
                   </td>
                   <td className="tracks-table__index tracks-table__fixed-column">
-                    {playedTrackIdSet.has(track.id) ? "✓ " : ""}{index + 1}
+                    {playedTrackIdSet.has(track.id) ? "✓ " : ""}{firstRow + index + 1}
                   </td>
                   {orderedVisibleColumns.map(
                     (columnId) => {
@@ -1576,6 +1597,9 @@ export default function TracksTable({
                 </tr>
               );
             })}
+            {virtualizeRows && virtualRows.after > 0 && (
+              <tr aria-hidden="true"><td colSpan={tableColumns} style={{ height: virtualRows.after, padding: 0, border: 0 }} /></tr>
+            )}
           </tbody>
         </table>
       </div>

@@ -9,7 +9,6 @@ import AppLayout from "./components/layout/AppLayout";
 import DashboardPage from "./pages/DashboardPage";
 const LivePage = lazy(() => import("./pages/LivePage"));
 const PlaylistDetailPage = lazy(() => import("./pages/PlaylistDetailPage"));
-const PlaylistCategoryPage = lazy(() => import("./pages/PlaylistCategoryPage"));
 const PlaylistsPage = lazy(() => import("./pages/PlaylistsPage"));
 const TracksPage = lazy(() => import("./pages/TracksPage"));
 
@@ -37,7 +36,7 @@ export default function App() {
           }
         />
 
-        <Route path="playlists/category/:categoryId" element={<PlaylistCategoryPage />} />
+        <Route path="playlists/category/:categoryId" element={<PlaylistDetailPage />} />
 
         <Route
           path="playlists/:playlistId"

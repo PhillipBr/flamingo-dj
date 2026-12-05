@@ -2,7 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, typ
 import type { Track } from "../types/track";
 import { trackWindow } from "../utils/virtualTrackRange";
 
-export function useVirtualTrackRows(tracks: Track[], wrapperRef: RefObject<HTMLDivElement | null>, layoutKey: string) {
+export function useVirtualTrackRows(tracks: Track[], wrapperRef: RefObject<HTMLDivElement | null>, layoutKey: string, enabled = true) {
   const heights = useRef(new Map<string, number>());
   const frame = useRef<number | null>(null);
   const [revision, setRevision] = useState(0);
@@ -15,15 +15,17 @@ export function useVirtualTrackRows(tracks: Track[], wrapperRef: RefObject<HTMLD
   const range = trackWindow(offsets, viewport.top, viewport.height);
 
   const readViewport = useCallback(() => {
+    if (!enabled) return;
     const wrapper = wrapperRef.current;
     if (!wrapper) return;
     const header = wrapper.querySelector("thead")?.getBoundingClientRect().height ?? 0;
     const top = Math.max(0, wrapper.scrollTop - header);
     const height = wrapper.clientHeight || 600;
     setViewport(old => old.top === top && old.height === height ? old : {top, height});
-  }, [wrapperRef]);
+  }, [enabled, wrapperRef]);
 
   useEffect(() => {
+    if (!enabled) return;
     const wrapper = wrapperRef.current;
     if (!wrapper) return;
     const onScroll = () => {
@@ -42,14 +44,16 @@ export function useVirtualTrackRows(tracks: Track[], wrapperRef: RefObject<HTMLD
       if (frame.current !== null) cancelAnimationFrame(frame.current);
       frame.current = null;
     };
-  }, [wrapperRef, readViewport, tracks.length]);
+  }, [enabled, wrapperRef, readViewport, tracks.length]);
 
   useLayoutEffect(() => {
+    if (!enabled) return;
     heights.current.clear();
     setRevision(value => value + 1);
-  }, [layoutKey]);
+  }, [enabled, layoutKey]);
 
   useLayoutEffect(() => {
+    if (!enabled) return;
     const wrapper = wrapperRef.current;
     if (!wrapper) return;
     const rows = Array.from(wrapper.querySelectorAll<HTMLTableRowElement>("tbody tr[data-track-id]"));
@@ -68,16 +72,17 @@ export function useVirtualTrackRows(tracks: Track[], wrapperRef: RefObject<HTMLD
     const observer = typeof ResizeObserver !== "undefined" ? new ResizeObserver(measure) : null;
     rows.forEach(row => observer?.observe(row));
     return () => observer?.disconnect();
-  }, [range.start, range.end, tracks, layoutKey, wrapperRef]);
+  }, [enabled, range.start, range.end, tracks, layoutKey, wrapperRef]);
 
   // Clamp scroll after a search/filter shrinks the collection.
   useLayoutEffect(() => {
+    if (!enabled) return;
     const wrapper = wrapperRef.current;
     if (!wrapper) return;
     const maximum = Math.max(0, wrapper.scrollHeight - wrapper.clientHeight);
     if (wrapper.scrollTop > maximum) wrapper.scrollTop = maximum;
     readViewport();
-  }, [tracks, readViewport, wrapperRef]);
+  }, [enabled, tracks, readViewport, wrapperRef]);
 
   const revealTrack = useCallback((id: string) => {
     const wrapper = wrapperRef.current;
