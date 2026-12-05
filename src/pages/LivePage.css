@@ -730,3 +730,9 @@
   font: inherit;
   font-size: 1rem;
 }
+
+
+.live-requests__actions .live-requests__erase-all:not(:disabled) {
+  border-color: rgba(255, 113, 148, .4);
+  color: #ff9cb7;
+}

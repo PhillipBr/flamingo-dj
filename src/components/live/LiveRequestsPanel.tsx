@@ -64,6 +64,26 @@ export default function LiveRequestsPanel({ tracks }: { tracks: Track[] }) {
     }
   }
 
+  async function eraseAllRequests() {
+    if (!connected || busy || !hasRequests) return;
+    const confirmed = window.confirm(
+      "Erase all pending and played requests up to the latest one shown? This cannot be undone.",
+    );
+    if (!confirmed) return;
+
+    const latestId = Math.max(...requests.map(({ id }) => id));
+    setBusy(true);
+    try {
+      const { error } = await supabase.from("dj_guest_requests").delete().lte("id", latestId);
+      if (error) throw error;
+      await refresh();
+    } catch {
+      setMessage("Could not erase all requests. Refresh and try again.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
   async function changeRequest(id: number, status: RequestStatus | "erase") {
     if (status === "erase" && !window.confirm("Erase this request?")) return;
     setBusy(true);
@@ -95,6 +115,10 @@ export default function LiveRequestsPanel({ tracks }: { tracks: Track[] }) {
             </button>
           )}
           <button type="button" disabled={busy || !connected} onClick={() => void refresh()}>Refresh</button>
+          <button type="button" className="live-requests__erase-all"
+            disabled={busy || !connected || !hasRequests} onClick={() => void eraseAllRequests()}>
+            Erase All
+          </button>
           <a href={catalogUrl} target="_blank" rel="noopener">Open guest catalog</a>
         </div>
         {showSignIn && (
