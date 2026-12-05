@@ -14,10 +14,16 @@ const confirmation = document.querySelector("#confirmation");
 const feedback = document.querySelector("#request-feedback");
 const send = confirmation.querySelector('[value="send"]');
 const cancel = confirmation.querySelector('[value="cancel"]');
-const catalogFeedback = document.createElement("p");
-catalogFeedback.setAttribute("role", "status");
-list.before(catalogFeedback);
-catalogFeedback.hidden = true;
+const catalog = document.querySelector("#catalog");
+const receipt = document.querySelector("#request-receipt");
+const receiptTitle = document.querySelector("#receipt-title");
+const receiptTrack = document.querySelector("#receipt-track");
+const closePage = document.querySelector("#close-page");
+const closeHint = document.querySelector("#close-hint");
+closePage.addEventListener("click", () => {
+  window.close();
+  closeHint.hidden = false;
+});
 let selectedRequest;
 let guestId;
 
@@ -60,9 +66,12 @@ confirmation.querySelector("form").addEventListener("submit", async (event) => {
       signal: AbortSignal.timeout(10000),
     });
     if (!reply.ok) throw new Error("Request failed");
-    catalogFeedback.textContent = "Request sent: " + selectedRequest.title;
-    catalogFeedback.hidden = false;
     confirmation.close("send");
+    receiptTrack.textContent = selectedRequest.title + " — " + selectedRequest.artist;
+    catalog.hidden = true;
+    receipt.hidden = false;
+    receiptTitle.focus();
+    if (window.opener) window.close();
   } catch {
     feedback.textContent = "Could not send the request. Please try again.";
   } finally {
