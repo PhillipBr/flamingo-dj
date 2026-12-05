@@ -1,4 +1,6 @@
-import { createClient } from "@supabase/supabase-js";
+import { isSupabaseConfigured, supabase as sharedSupabase } from "../api/supabaseClient";
+
+const supabase = isSupabaseConfigured() ? sharedSupabase : null;
 
 import type {
   MatchFeedbackRecord,
@@ -6,19 +8,6 @@ import type {
 } from "../types/matchV2";
 
 const STORAGE_KEY = "flamingo-dj-match-feedback-v2";
-
-const supabaseUrl = String(
-  import.meta.env.VITE_SUPABASE_URL ?? "",
-).trim();
-
-const supabaseAnonKey = String(
-  import.meta.env.VITE_SUPABASE_ANON_KEY ?? "",
-).trim();
-
-const supabase =
-  supabaseUrl && supabaseAnonKey
-    ? createClient(supabaseUrl, supabaseAnonKey)
-    : null;
 
 function validRating(value: unknown): value is MatchHumanRating {
   return value === 0 || value === 1 || value === 2 || value === 3;

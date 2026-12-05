@@ -31,7 +31,7 @@ import playlistSpotifyLinks from "../data/JSON/config/playlist-spotify-links.jso
 
 import {
   loadPlaylistSyncLocal,
-  loadPlaylistSyncRecord,
+  loadPlaylistSyncCloud,
 } from "../utils/playlistCloudSync";
 
 import BulkActionsBar from "../components/tracks/BulkActionsBar";
@@ -549,77 +549,42 @@ export default function PlaylistDetailPage() {
       return;
     }
 
-    const applyTrackIds = (
-      trackIds: string[],
-    ) => {
-      if (
-        trackIds.length ===
-        0
-      ) {
-        return;
-      }
+    const applyTrackIds = (trackIds: string[]) => {
+      if (!trackIds.length) return;
+      setPlaylists((current) => {
+        const index = current.findIndex((item) => item.id === playlistId);
+        const playlist = current[index];
+        if (!playlist || (
+          playlist.trackIds.length === trackIds.length &&
+          playlist.trackIds.every((id, position) => id === trackIds[position])
+        )) return current;
 
-      setPlaylists(
-        (currentPlaylists) =>
-          currentPlaylists.map(
-            (currentPlaylist) =>
-              currentPlaylist.id ===
-              playlistId
-                ? {
-                    ...currentPlaylist,
-
-                    trackIds,
-
-                    updatedAt:
-                      "Synced",
-                  }
-                : currentPlaylist,
-          ),
-      );
+        const next = [...current];
+        next[index] = { ...playlist, trackIds, updatedAt: "Synced" };
+        return next;
+      });
     };
 
-    const local =
-      loadPlaylistSyncLocal(
-        playlistId,
-      );
+    const local = loadPlaylistSyncLocal(playlistId);
+    if (local) applyTrackIds(local.trackIds);
 
-    if (
-      local?.trackIds.length
-    ) {
-      applyTrackIds(
-        local.trackIds,
-      );
-    }
-
-    let cancelled =
-      false;
-
-    void loadPlaylistSyncRecord(
-      playlistId,
-    ).then(
-      (record) => {
-        if (
-          cancelled ||
-          !record ||
-          record.trackIds.length ===
-            0
-        ) {
-          return;
-        }
-
-        applyTrackIds(
-          record.trackIds,
-        );
-      },
-    );
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), 8000);
+    // Display local data immediately. Only apply a cloud response for this visit.
+    void loadPlaylistSyncCloud(playlistId, controller.signal)
+      .then((record) => {
+        if (!controller.signal.aborted && record) applyTrackIds(record.trackIds);
+      })
+      .catch((error) => {
+        if (!controller.signal.aborted) console.warn("Playlist sync unavailable", error);
+      })
+      .finally(() => window.clearTimeout(timeout));
 
     return () => {
-      cancelled =
-        true;
+      window.clearTimeout(timeout);
+      controller.abort();
     };
-  }, [
-    playlistId,
-  ]);
+  }, [playlistId]);
 
   const isGeneratedPlaylist =
     useMemo(() => {

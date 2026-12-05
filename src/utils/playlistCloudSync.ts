@@ -1,6 +1,6 @@
-import {
-  createClient,
-} from "@supabase/supabase-js";
+import { isSupabaseConfigured, supabase as sharedSupabase } from "../api/supabaseClient";
+
+const syncSupabase = isSupabaseConfigured() ? sharedSupabase : null;
 
 export type PlaylistSyncRecord = {
   flamingoPlaylistId: string;
@@ -56,41 +56,6 @@ type PlaylistSyncRow = {
 
 const STORAGE_PREFIX =
   "flamingo-dj-playlist-sync-v2:";
-
-const supabaseUrl =
-  String(
-    import.meta.env
-      .VITE_SUPABASE_URL ??
-      "",
-  ).trim();
-
-const supabaseAnonKey =
-  String(
-    import.meta.env
-      .VITE_SUPABASE_ANON_KEY ??
-      "",
-  ).trim();
-
-const syncSupabase =
-  supabaseUrl &&
-  supabaseAnonKey
-    ? createClient(
-        supabaseUrl,
-        supabaseAnonKey,
-        {
-          auth: {
-            persistSession:
-              true,
-
-            autoRefreshToken:
-              true,
-
-            detectSessionInUrl:
-              true,
-          },
-        },
-      )
-    : null;
 
 function storageKey(
   playlistId: string,
@@ -245,6 +210,7 @@ async function currentUserId(): Promise<
 
 export async function loadPlaylistSyncCloud(
   playlistId: string,
+  signal?: AbortSignal,
 ): Promise<PlaylistSyncRecord | null> {
   if (
     !syncSupabase
@@ -252,20 +218,17 @@ export async function loadPlaylistSyncCloud(
     return null;
   }
 
-  const userId =
-    await currentUserId();
+  // The query is authorized by Supabase RLS against the session token.
+  const { data: { session } } = await syncSupabase.auth.getSession();
+  const userId = session?.user.id;
 
   if (
-    !userId
+    !userId || signal?.aborted
   ) {
     return null;
   }
 
-  const {
-    data,
-    error,
-  } =
-    await syncSupabase
+  const query = syncSupabase
       .from(
         "dj_playlist_sync",
       )
@@ -287,10 +250,12 @@ export async function loadPlaylistSyncCloud(
       .eq(
         "flamingo_playlist_id",
         playlistId,
-      )
-      .maybeSingle();
+      );
+  if (signal) query.abortSignal(signal);
+  const { data, error } = await query.maybeSingle();
 
   if (
+    signal?.aborted ||
     error ||
     !data
   ) {
