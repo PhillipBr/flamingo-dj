@@ -19,7 +19,6 @@ import {
 } from "../../utils/matchV2";
 
 import {
-  loadMatchFeedback,
   loadMatchFeedbackLocal,
   saveMatchRating,
 } from "../../utils/matchFeedbackStorage";
@@ -121,18 +120,6 @@ export default function MatchSongsPanel({
       setTargetPlaylistId(otherPlaylists[0].id);
     }
   }, [searchMode, targetPlaylistId, otherPlaylists]);
-
-  useEffect(() => {
-    let cancelled = false;
-
-    void loadMatchFeedback().then((records) => {
-      if (!cancelled) setFeedback(records);
-    });
-
-    return () => {
-      cancelled = true;
-    };
-  }, []);
 
   const trackById = useMemo(
     () => new Map(libraryTracks.map((item) => [item.id, item])),
@@ -255,7 +242,7 @@ export default function MatchSongsPanel({
     setSavingKey(key);
 
     try {
-      const next = await saveMatchRating({
+      const next = saveMatchRating({
         sourceTrackId,
         targetTrackId,
         sourcePlaylistId,

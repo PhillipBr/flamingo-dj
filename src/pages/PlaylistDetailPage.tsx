@@ -31,7 +31,6 @@ import playlistSpotifyLinks from "../data/JSON/config/playlist-spotify-links.jso
 
 import {
   loadPlaylistSyncLocal,
-  loadPlaylistSyncCloud,
 } from "../utils/playlistCloudSync";
 
 import BulkActionsBar from "../components/tracks/BulkActionsBar";
@@ -567,23 +566,6 @@ export default function PlaylistDetailPage() {
 
     const local = loadPlaylistSyncLocal(playlistId);
     if (local) applyTrackIds(local.trackIds);
-
-    const controller = new AbortController();
-    const timeout = window.setTimeout(() => controller.abort(), 8000);
-    // Display local data immediately. Only apply a cloud response for this visit.
-    void loadPlaylistSyncCloud(playlistId, controller.signal)
-      .then((record) => {
-        if (!controller.signal.aborted && record) applyTrackIds(record.trackIds);
-      })
-      .catch((error) => {
-        if (!controller.signal.aborted) console.warn("Playlist sync unavailable", error);
-      })
-      .finally(() => window.clearTimeout(timeout));
-
-    return () => {
-      window.clearTimeout(timeout);
-      controller.abort();
-    };
   }, [playlistId]);
 
   const isGeneratedPlaylist =

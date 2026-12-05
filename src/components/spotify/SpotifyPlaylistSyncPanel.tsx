@@ -27,8 +27,7 @@ import {
 
 import {
   loadPlaylistSyncLocal,
-  loadPlaylistSyncRecord,
-  persistPlaylistSync,
+  savePlaylistSyncLocal,
 } from "../../utils/playlistCloudSync";
 
 import {
@@ -156,37 +155,12 @@ export default function SpotifyPlaylistSyncPanel({
     spotifyPlaylistId;
 
   useEffect(() => {
-    let cancelled =
-      false;
-
-    void loadPlaylistSyncRecord(
-      playlistId,
-    ).then(
-      (record) => {
-        if (
-          cancelled ||
-          !record
-        ) {
-          return;
-        }
-
-        setSpotifyPlaylistId(
-          record.spotifyPlaylistId,
-        );
-
-        setSpotifyPlaylistName(
-          record.spotifyPlaylistName,
-        );
-      },
-    );
-
-    return () => {
-      cancelled =
-        true;
-    };
-  }, [
-    playlistId,
-  ]);
+    const record = loadPlaylistSyncLocal(playlistId);
+    if (record) {
+      setSpotifyPlaylistId(record.spotifyPlaylistId);
+      setSpotifyPlaylistName(record.spotifyPlaylistName);
+    }
+  }, [playlistId]);
 
   const currentOrderSummary =
     useMemo(
@@ -255,7 +229,7 @@ export default function SpotifyPlaylistSyncPanel({
     return false;
   }
 
-  async function persistCurrentOrder(
+  function persistCurrentOrder(
     trackIds: string[],
     direction:
       | "spotify_to_flamingo"
@@ -267,7 +241,7 @@ export default function SpotifyPlaylistSyncPanel({
     nextSpotifyPlaylistName =
       spotifyPlaylistName,
   ) {
-    return persistPlaylistSync({
+    savePlaylistSyncLocal({
       flamingoPlaylistId:
         playlistId,
 
@@ -328,8 +302,7 @@ export default function SpotifyPlaylistSyncPanel({
           result.playlist.name,
         );
 
-        const persisted =
-          await persistCurrentOrder(
+        persistCurrentOrder(
             playlistTracks.map(
               (track) =>
                 track.id,
@@ -340,11 +313,7 @@ export default function SpotifyPlaylistSyncPanel({
           );
 
         setStatus(
-          `Spotify playlist created · ${result.resolved} tracks · association saved ${
-            persisted.cloudSaved
-              ? "to Supabase"
-              : "locally"
-          }.`,
+          `Spotify playlist created · ${result.resolved} tracks · association saved locally.`,
         );
 
         return;
@@ -364,8 +333,7 @@ export default function SpotifyPlaylistSyncPanel({
           hydrated.tracks,
         );
 
-      const persisted =
-        await persistCurrentOrder(
+      persistCurrentOrder(
           playlistTracks.map(
             (track) =>
               track.id,
@@ -374,11 +342,7 @@ export default function SpotifyPlaylistSyncPanel({
         );
 
       setStatus(
-        `Push complete · ${result.resolved}/${result.requested} tracks in current Play Order · saved ${
-          persisted.cloudSaved
-            ? "to Supabase"
-            : "locally"
-        }.`,
+        `Push complete · ${result.resolved}/${result.requested} tracks in current Play Order · saved locally.`,
       );
     } catch (
       error
@@ -534,8 +498,7 @@ export default function SpotifyPlaylistSyncPanel({
           track.id,
       );
 
-    const persisted =
-      await persistCurrentOrder(
+    persistCurrentOrder(
         trackIds,
         "spotify_to_flamingo",
       );
@@ -545,11 +508,7 @@ export default function SpotifyPlaylistSyncPanel({
     );
 
     setStatus(
-      `Pull applied · ${trackIds.length} tracks · saved ${
-        persisted.cloudSaved
-          ? "to Supabase"
-          : "locally"
-      }.`,
+      `Pull applied · ${trackIds.length} tracks · saved locally.`,
     );
   }
 
@@ -638,8 +597,7 @@ export default function SpotifyPlaylistSyncPanel({
       partyPreview.tracks,
     );
 
-    const persisted =
-      await persistCurrentOrder(
+    persistCurrentOrder(
         partyPreview.tracks.map(
           (track) =>
             track.id,
@@ -656,11 +614,7 @@ export default function SpotifyPlaylistSyncPanel({
     );
 
     setStatus(
-      `Party Sort applied · new Play Order saved ${
-        persisted.cloudSaved
-          ? "to Supabase"
-          : "locally"
-      }. Push to Spotify when ready.`,
+      `Party Sort applied · new Play Order saved locally. Push to Spotify when ready.`,
     );
   }
 

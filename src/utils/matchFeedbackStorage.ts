@@ -1,7 +1,3 @@
-import { isSupabaseConfigured, supabase as sharedSupabase } from "../api/supabaseClient";
-
-const supabase = isSupabaseConfigured() ? sharedSupabase : null;
-
 import type {
   MatchFeedbackRecord,
   MatchHumanRating,
@@ -64,64 +60,7 @@ function upsertLocal(record: MatchFeedbackRecord): MatchFeedbackRecord[] {
   return next;
 }
 
-export async function loadMatchFeedback(): Promise<MatchFeedbackRecord[]> {
-  const local = loadMatchFeedbackLocal();
-  if (!supabase) return local;
-
-  const { data: authData } = await supabase.auth.getUser();
-  if (!authData.user) return local;
-
-  const { data, error } = await supabase
-    .from("dj_match_feedback")
-    .select(
-      "source_track_id,target_track_id,source_playlist_id,target_playlist_id,rating,technical_score,bpm_score,key_score,energy_score,created_at,updated_at",
-    );
-
-  if (error || !Array.isArray(data)) return local;
-
-  const cloud: MatchFeedbackRecord[] = [];
-
-  for (const row of data) {
-    if (!validRating(row.rating)) continue;
-
-    cloud.push({
-      sourceTrackId: String(row.source_track_id),
-      targetTrackId: String(row.target_track_id),
-      sourcePlaylistId: row.source_playlist_id
-        ? String(row.source_playlist_id)
-        : null,
-      targetPlaylistId: row.target_playlist_id
-        ? String(row.target_playlist_id)
-        : null,
-      rating: row.rating,
-      technicalScore: Number(row.technical_score) || 0,
-      bpmScore: Number(row.bpm_score) || 0,
-      keyScore: Number(row.key_score) || 0,
-      energyScore: Number(row.energy_score) || 0,
-      createdAt: String(row.created_at),
-      updatedAt: String(row.updated_at),
-    });
-  }
-
-  const merged = new Map<string, MatchFeedbackRecord>();
-
-  for (const item of [...local, ...cloud]) {
-    const key = [
-      item.sourceTrackId,
-      item.targetTrackId,
-      item.sourcePlaylistId ?? "",
-      item.targetPlaylistId ?? "",
-    ].join("::");
-
-    merged.set(key, item);
-  }
-
-  const result = Array.from(merged.values());
-  saveLocal(result);
-  return result;
-}
-
-export async function saveMatchRating(args: {
+export function saveMatchRating(args: {
   sourceTrackId: string;
   targetTrackId: string;
   sourcePlaylistId: string | null;
@@ -131,7 +70,7 @@ export async function saveMatchRating(args: {
   bpmScore: number;
   keyScore: number;
   energyScore: number;
-}): Promise<MatchFeedbackRecord[]> {
+}): MatchFeedbackRecord[] {
   const now = new Date().toISOString();
 
   const record: MatchFeedbackRecord = {
@@ -140,41 +79,5 @@ export async function saveMatchRating(args: {
     updatedAt: now,
   };
 
-  const local = upsertLocal(record);
-  if (!supabase) return local;
-
-  const { data: authData } = await supabase.auth.getUser();
-  const user = authData.user;
-  if (!user) return local;
-
-  const { error } = await supabase
-    .from("dj_match_feedback")
-    .upsert(
-      {
-        user_id: user.id,
-        source_track_id: args.sourceTrackId,
-        target_track_id: args.targetTrackId,
-        source_playlist_id: args.sourcePlaylistId,
-        target_playlist_id: args.targetPlaylistId,
-        rating: args.rating,
-        technical_score: args.technicalScore,
-        bpm_score: args.bpmScore,
-        key_score: args.keyScore,
-        energy_score: args.energyScore,
-        updated_at: now,
-      },
-      {
-        onConflict:
-          "user_id,source_track_id,target_track_id,source_playlist_id,target_playlist_id",
-      },
-    );
-
-  if (error) {
-    console.warn(
-      "MATCH V2: Supabase save failed. Local rating is preserved.",
-      error,
-    );
-  }
-
-  return local;
+  return upsertLocal(record);
 }

@@ -7,7 +7,7 @@ import {
 import AppLayout from "./components/layout/AppLayout";
 
 import DashboardPage from "./pages/DashboardPage";
-import LivePage from "./pages/LivePage";
+const LivePage = lazy(() => import("./pages/LivePage"));
 const PlaylistDetailPage = lazy(() => import("./pages/PlaylistDetailPage"));
 const PlaylistCategoryPage = lazy(() => import("./pages/PlaylistCategoryPage"));
 const PlaylistsPage = lazy(() => import("./pages/PlaylistsPage"));
