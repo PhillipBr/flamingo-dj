@@ -2,11 +2,6 @@ import type {
   Track,
 } from "../types/track";
 
-import {
-  buildTrackEditPayload,
-  queuePendingTrackEdit,
-} from "../api/pendingTrackEditsApi";
-
 export type LocalJsonSaveResult = {
   saved: boolean;
   catalogUpdated: boolean;
@@ -134,6 +129,9 @@ export async function syncTrackEdit(
 ): Promise<TrackEditSyncResult> {
   const warnings:
     string[] = [];
+
+  const { buildTrackEditPayload, queuePendingTrackEdit } =
+    await import("../api/pendingTrackEditsApi");
 
   const payload =
     buildTrackEditPayload(

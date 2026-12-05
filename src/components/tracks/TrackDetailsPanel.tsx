@@ -6,6 +6,8 @@ import {
 } from "lucide-react";
 
 import {
+  lazy,
+  Suspense,
   useEffect,
   useState,
   type FormEvent,
@@ -30,9 +32,10 @@ import {
   syncTrackEdit,
 } from "../../utils/trackEditSync";
 
-import SupabaseSyncAccount from "../sync/SupabaseSyncAccount";
 import TrackEditConfirmationModal, { type TrackEditDiff } from "../sync/TrackEditConfirmationModal";
 import { buildTrackEditDiffs } from "../../utils/trackEditDiff";
+
+const SupabaseSyncAccount = lazy(() => import("../sync/SupabaseSyncAccount"));
 
 type EditableTrackFields = {
   title: string;
@@ -833,7 +836,9 @@ export default function TrackDetailsPanel({
           </label>
         </section>
 
-        <SupabaseSyncAccount />
+        <Suspense fallback={null}>
+          <SupabaseSyncAccount />
+        </Suspense>
 
         {saveMessage && (
           <p className="track-details-form__helper">
