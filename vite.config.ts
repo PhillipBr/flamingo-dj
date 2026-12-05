@@ -538,6 +538,16 @@ export default defineConfig({
     strictPort: true,
   },
 build: {
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [{
+            name: "live-supabase",
+            test: /[/\\](?:node_modules[/\\]@supabase[/\\]|src[/\\]api[/\\]supabaseClient\.ts$)/,
+          }],
+        },
+      },
+    },
     chunkSizeWarningLimit:
       1500,
   },
