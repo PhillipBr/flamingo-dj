@@ -1136,7 +1136,7 @@ export default function LivePage() {
           </div>
         </header>
 
-        <LiveRequestsPanel />
+        <LiveRequestsPanel tracks={tracks} />
         <LiveSetWorkspace
           tracks={tracks}
           playlists={playlists}
@@ -1242,7 +1242,7 @@ export default function LivePage() {
         </div>
       </header>
 
-      <LiveRequestsPanel />
+      <LiveRequestsPanel tracks={tracks} />
       <LiveSetWorkspace
         tracks={tracks}
         playlists={playlists}

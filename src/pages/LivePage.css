@@ -639,20 +639,60 @@
   color: inherit;
 }
 
-.live-requests__list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
+.live-requests__table-scroll {
+  min-width: 0;
+  overflow-x: auto;
+  border: 1px solid var(--color-border, #66465d);
+  border-radius: 10px;
 }
 
-.live-requests__list li {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 0;
+.live-requests__body {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.live-requests__table {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.live-requests__table th,
+.live-requests__table td {
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.live-requests__table thead {
+  background: rgba(255, 255, 255, .04);
+}
+
+.live-requests__table tbody tr {
   border-top: 1px solid var(--color-border, #66465d);
+}
+
+.live-requests__table tbody tr:hover {
+  background: rgba(229, 68, 136, .08);
+}
+
+.live-requests__table th[scope="row"] {
+  min-width: 160px;
+}
+
+.live-requests__artist {
+  display: block;
+  margin-top: 2px;
+  color: var(--color-text-muted, #baacb6);
+  font-size: .875rem;
+  font-weight: 400;
+}
+
+.live-requests__popularity {
+  display: inline-block;
+  padding: 3px 7px;
+  border-radius: 6px;
+  color: #ffcf8c;
+  background: #462e19;
 }
 
 .live-requests__status {

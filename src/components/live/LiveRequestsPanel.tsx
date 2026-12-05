@@ -1,23 +1,33 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { ChevronRight, Music2 } from "lucide-react";
 import { signInWithPassword } from "../../api/supabaseAuth";
 import { isSupabaseConfigured, supabase } from "../../api/supabaseClient";
 
+import type { Track } from "../../types/track";
+import { getCamelotKey } from "../../utils/camelot";
+
 type RequestStatus = "pending" | "played";
 type GuestRequest = {
   id: number;
+  song_id: string;
   title: string;
   artist: string;
   status: RequestStatus;
 };
 
-export default function LiveRequestsPanel() {
+export default function LiveRequestsPanel({ tracks }: { tracks: Track[] }) {
   const catalogUrl = import.meta.env.BASE_URL + "requests/";
   const [requests, setRequests] = useState<GuestRequest[]>([]);
   const [connected, setConnected] = useState(false);
   const [busy, setBusy] = useState(false);
   const [showSignIn, setShowSignIn] = useState(false);
   const [message, setMessage] = useState("Connect to load guest requests.");
+
+  const hasRequests = requests.length > 0;
+  const tracksById = useMemo(
+    () => new Map((hasRequests ? tracks : []).map((track) => [track.id, track])),
+    [hasRequests, tracks],
+  );
 
   async function refresh(credentials?: { email: string; password: string }) {
     setBusy(true);
@@ -39,7 +49,7 @@ export default function LiveRequestsPanel() {
       if (access.error) throw access.error;
       if (!access.data) throw new Error("This account does not have access to guest requests.");
       const { data, error } = await supabase.from("dj_guest_requests")
-        .select("id, title, artist, status").order("created_at", { ascending: false })
+        .select("id, song_id, title, artist, status").order("created_at", { ascending: false })
         .order("id", { ascending: false }).limit(100);
       if (error) throw error;
       setRequests(data);
@@ -107,21 +117,53 @@ export default function LiveRequestsPanel() {
         )}
         <p role="status">{busy ? "Updating requests…" : message}</p>
         {requests.length > 0 && (
-          <ul className="live-requests__list">
-            {requests.map((request) => (
-              <li key={request.id}>
-                <div><strong>{request.title}</strong><div>{request.artist}</div></div>
-                <div className="live-requests__actions">
-                  <span className={"live-requests__status live-requests__status--" + request.status}>
-                    {request.status === "played" ? "Played" : "Pending"}
-                  </span>
-                  <button type="button" disabled={busy || request.status === "played"} onClick={() => void changeRequest(request.id, "played")}>Played</button>
-                  <button type="button" disabled={busy || request.status === "pending"} onClick={() => void changeRequest(request.id, "pending")}>Pending</button>
-                  <button type="button" disabled={busy} onClick={() => void changeRequest(request.id, "erase")}>Erase</button>
-                </div>
-              </li>
-            ))}
-          </ul>
+          <div className="live-requests__table-scroll" role="region" aria-label="Guest requests" tabIndex={0}>
+            <table className="live-requests__table">
+              <thead>
+                <tr>
+                  <th scope="col">Track</th>
+                  <th scope="col">BPM</th>
+                  <th scope="col">Popularity</th>
+                  <th scope="col">Key</th>
+                  <th scope="col">Energy</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                {requests.map((request) => {
+                  const track = tracksById.get(request.song_id);
+                  return (
+                    <tr key={request.id}>
+                      <th scope="row">
+                        <strong>{track?.title ?? request.title}</strong>
+                        <span className="live-requests__artist">{track?.artist ?? request.artist}</span>
+                      </th>
+                      <td>{track?.tempo ?? "—"}</td>
+                      <td><span className="live-requests__popularity">{track?.spotifyPopularity ?? "—"}</span></td>
+                      <td>
+                        {track?.musicalKey ?? "—"}
+                        {track?.musicalKey && <span className="live-requests__artist">{getCamelotKey(track.musicalKey)}</span>}
+                      </td>
+                      <td>{track?.energy ?? "—"}</td>
+                      <td>
+                        <span className={"live-requests__status live-requests__status--" + request.status}>
+                          {request.status === "played" ? "Played" : "Pending"}
+                        </span>
+                      </td>
+                      <td>
+                        <div className="live-requests__actions">
+                          <button type="button" disabled={busy || request.status === "played"} onClick={() => void changeRequest(request.id, "played")}>Played</button>
+                          <button type="button" disabled={busy || request.status === "pending"} onClick={() => void changeRequest(request.id, "pending")}>Pending</button>
+                          <button type="button" disabled={busy} onClick={() => void changeRequest(request.id, "erase")}>Erase</button>
+                        </div>
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
         )}
       </div>
     </details>
