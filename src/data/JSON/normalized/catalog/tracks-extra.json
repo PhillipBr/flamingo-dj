@@ -1,7 +1,7 @@
 {
   "schemaVersion": 6,
   "catalogType": "extra",
-  "updatedAt": "2026-12-20T20:00:16",
+  "updatedAt": "2026-12-28T18:04:24",
   "tracks": {
     "53": {
       "album": "SOS",
@@ -464450,7 +464450,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/6wMr4zKPrrR0UVz08WtUWc",
         "spotifyId": "6wMr4zKPrrR0UVz08WtUWc",
         "musicBrainzId": "7fa03932-cd68-498f-aa4f-d4a6a2ce6071",
-        "popularity": 68,
+        "popularity": 67,
         "followers": 1727650
       }
     },
@@ -465541,7 +465541,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5mIowAJMp7RKNheelruV5z",
         "spotifyId": "5mIowAJMp7RKNheelruV5z",
         "musicBrainzId": "ab886374-8565-4407-ac50-f76baadd4c7f",
-        "popularity": 68,
+        "popularity": 66,
         "followers": 262065
       }
     },
@@ -471886,7 +471886,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/08jywfUS0hp8XYlYs0cvz8",
         "spotifyId": "08jywfUS0hp8XYlYs0cvz8",
         "musicBrainzId": "8a0a4b30-a611-42a9-8716-f530f99cb869",
-        "popularity": 67,
+        "popularity": 66,
         "followers": 259635
       }
     },
@@ -471918,7 +471918,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/08jywfUS0hp8XYlYs0cvz8",
         "spotifyId": "08jywfUS0hp8XYlYs0cvz8",
         "musicBrainzId": "8a0a4b30-a611-42a9-8716-f530f99cb869",
-        "popularity": 67,
+        "popularity": 66,
         "followers": 259635
       }
     },
@@ -472031,7 +472031,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5mIowAJMp7RKNheelruV5z",
         "spotifyId": "5mIowAJMp7RKNheelruV5z",
         "musicBrainzId": "ab886374-8565-4407-ac50-f76baadd4c7f",
-        "popularity": 68,
+        "popularity": 66,
         "followers": 262065
       }
     },
@@ -476258,7 +476258,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/6wMr4zKPrrR0UVz08WtUWc",
         "spotifyId": "6wMr4zKPrrR0UVz08WtUWc",
         "musicBrainzId": "7fa03932-cd68-498f-aa4f-d4a6a2ce6071",
-        "popularity": 68,
+        "popularity": 67,
         "followers": 1727650
       }
     },
@@ -490594,7 +490594,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By",
         "spotifyId": "5PlfkPxwCpRRWQJBxCa0By",
         "musicBrainzId": "eead7215-59da-45f5-b719-62f349ef4133",
-        "popularity": 86,
+        "popularity": 83,
         "followers": 1112191
       }
     },
@@ -520715,7 +520715,7 @@
       "artistDetails": {
         "artistId": "1153",
         "name": "Tinlicker",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb5c216e4bdf9cfd19c5e969be",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb6690a97712d77110c9c71663",
         "genres": [
           "dance",
           "melodic house",
@@ -520726,7 +520726,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5EmEZjq8eHEC6qFnT63Lza",
         "spotifyId": "5EmEZjq8eHEC6qFnT63Lza",
         "musicBrainzId": null,
-        "popularity": 66,
+        "popularity": 65,
         "followers": 253184
       }
     },
@@ -530714,7 +530714,7 @@
       "artistDetails": {
         "artistId": "532",
         "name": "Fred again..",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf760292919aee89e58d943d9",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
         "genres": [
           "edm",
           "electronic",
@@ -530727,7 +530727,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
         "spotifyId": "4oLeXFyACqeem2VImYeBFe",
         "musicBrainzId": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-        "popularity": 84,
+        "popularity": 82,
         "followers": 2808594
       }
     },
@@ -530749,7 +530749,7 @@
       "artistDetails": {
         "artistId": "532",
         "name": "Fred again..",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf760292919aee89e58d943d9",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
         "genres": [
           "edm",
           "electronic",
@@ -530762,7 +530762,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
         "spotifyId": "4oLeXFyACqeem2VImYeBFe",
         "musicBrainzId": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-        "popularity": 84,
+        "popularity": 82,
         "followers": 2808594
       }
     },
@@ -530784,7 +530784,7 @@
       "artistDetails": {
         "artistId": "532",
         "name": "Fred again..",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf760292919aee89e58d943d9",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
         "genres": [
           "edm",
           "electronic",
@@ -530797,7 +530797,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
         "spotifyId": "4oLeXFyACqeem2VImYeBFe",
         "musicBrainzId": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-        "popularity": 84,
+        "popularity": 82,
         "followers": 2808594
       }
     },
@@ -530819,7 +530819,7 @@
       "artistDetails": {
         "artistId": "532",
         "name": "Fred again..",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf760292919aee89e58d943d9",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
         "genres": [
           "edm",
           "electronic",
@@ -530832,7 +530832,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
         "spotifyId": "4oLeXFyACqeem2VImYeBFe",
         "musicBrainzId": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-        "popularity": 84,
+        "popularity": 82,
         "followers": 2808594
       }
     },
@@ -530859,7 +530859,7 @@
       "artistDetails": {
         "artistId": "532",
         "name": "Fred again..",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf760292919aee89e58d943d9",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
         "genres": [
           "edm",
           "electronic",
@@ -530872,7 +530872,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
         "spotifyId": "4oLeXFyACqeem2VImYeBFe",
         "musicBrainzId": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-        "popularity": 84,
+        "popularity": 82,
         "followers": 2808594
       }
     },
@@ -530933,7 +530933,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK",
         "spotifyId": "5f7VJjfbwm532GiveGC0ZK",
         "musicBrainzId": "d42a5768-ada1-4fb6-85fd-f61aba6264e0",
-        "popularity": 88,
+        "popularity": 87,
         "followers": 24112296
       }
     },
@@ -530983,7 +530983,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5he5w2lnU9x7JFhnwcekXX",
         "spotifyId": "5he5w2lnU9x7JFhnwcekXX",
         "musicBrainzId": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
-        "popularity": 78,
+        "popularity": 77,
         "followers": 7736408
       }
     },
@@ -531020,7 +531020,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/6UCQYrcJ6wab6gnQ89OJFh",
         "spotifyId": "6UCQYrcJ6wab6gnQ89OJFh",
         "musicBrainzId": null,
-        "popularity": 66,
+        "popularity": 64,
         "followers": 712515
       }
     },
@@ -531075,7 +531075,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/0bRPtPZQkWHeG7MGk9eWlh",
         "spotifyId": "0bRPtPZQkWHeG7MGk9eWlh",
         "musicBrainzId": "b46efb1e-ecd9-4044-9820-14c64c2d657e",
-        "popularity": 69,
+        "popularity": 70,
         "followers": 736559
       }
     },
@@ -531097,7 +531097,7 @@
       "artistDetails": {
         "artistId": "532",
         "name": "Fred again..",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf760292919aee89e58d943d9",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
         "genres": [
           "edm",
           "electronic",
@@ -531110,7 +531110,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
         "spotifyId": "4oLeXFyACqeem2VImYeBFe",
         "musicBrainzId": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-        "popularity": 84,
+        "popularity": 82,
         "followers": 2808594
       }
     },
@@ -531132,7 +531132,7 @@
       "artistDetails": {
         "artistId": "532",
         "name": "Fred again..",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf760292919aee89e58d943d9",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
         "genres": [
           "edm",
           "electronic",
@@ -531145,7 +531145,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
         "spotifyId": "4oLeXFyACqeem2VImYeBFe",
         "musicBrainzId": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-        "popularity": 84,
+        "popularity": 82,
         "followers": 2808594
       }
     },
@@ -531167,7 +531167,7 @@
       "artistDetails": {
         "artistId": "532",
         "name": "Fred again..",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf760292919aee89e58d943d9",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
         "genres": [
           "edm",
           "electronic",
@@ -531180,7 +531180,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
         "spotifyId": "4oLeXFyACqeem2VImYeBFe",
         "musicBrainzId": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-        "popularity": 84,
+        "popularity": 82,
         "followers": 2808594
       }
     },
@@ -531202,7 +531202,7 @@
       "artistDetails": {
         "artistId": "532",
         "name": "Fred again..",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf760292919aee89e58d943d9",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
         "genres": [
           "edm",
           "electronic",
@@ -531215,7 +531215,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
         "spotifyId": "4oLeXFyACqeem2VImYeBFe",
         "musicBrainzId": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-        "popularity": 84,
+        "popularity": 82,
         "followers": 2808594
       }
     },
@@ -531237,7 +531237,7 @@
       "artistDetails": {
         "artistId": "532",
         "name": "Fred again..",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf760292919aee89e58d943d9",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
         "genres": [
           "edm",
           "electronic",
@@ -531250,7 +531250,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
         "spotifyId": "4oLeXFyACqeem2VImYeBFe",
         "musicBrainzId": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-        "popularity": 84,
+        "popularity": 82,
         "followers": 2808594
       }
     },
@@ -531300,7 +531300,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5he5w2lnU9x7JFhnwcekXX",
         "spotifyId": "5he5w2lnU9x7JFhnwcekXX",
         "musicBrainzId": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
-        "popularity": 78,
+        "popularity": 77,
         "followers": 7736408
       }
     },
@@ -531322,7 +531322,7 @@
       "artistDetails": {
         "artistId": "532",
         "name": "Fred again..",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf760292919aee89e58d943d9",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
         "genres": [
           "edm",
           "electronic",
@@ -531335,7 +531335,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
         "spotifyId": "4oLeXFyACqeem2VImYeBFe",
         "musicBrainzId": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-        "popularity": 84,
+        "popularity": 82,
         "followers": 2808594
       }
     },
@@ -531357,7 +531357,7 @@
       "artistDetails": {
         "artistId": "532",
         "name": "Fred again..",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf760292919aee89e58d943d9",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
         "genres": [
           "edm",
           "electronic",
@@ -531370,7 +531370,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
         "spotifyId": "4oLeXFyACqeem2VImYeBFe",
         "musicBrainzId": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-        "popularity": 84,
+        "popularity": 82,
         "followers": 2808594
       }
     },
@@ -531392,7 +531392,7 @@
       "artistDetails": {
         "artistId": "532",
         "name": "Fred again..",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf760292919aee89e58d943d9",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb68935b1f2ab5f3c2cb8c181a",
         "genres": [
           "edm",
           "electronic",
@@ -531405,7 +531405,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe",
         "spotifyId": "4oLeXFyACqeem2VImYeBFe",
         "musicBrainzId": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
-        "popularity": 84,
+        "popularity": 82,
         "followers": 2808594
       }
     },
@@ -532464,7 +532464,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/3dE92yGWcrboP1kC5SWyqu",
         "spotifyId": "3dE92yGWcrboP1kC5SWyqu",
         "musicBrainzId": "625e3105-172c-4425-ac57-069887fd401e",
-        "popularity": 66,
+        "popularity": 63,
         "followers": 98538
       }
     },
@@ -532847,7 +532847,7 @@
       "artistDetails": {
         "artistId": "4883",
         "name": "Paul Kalkbrenner",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba9d9f6a2934bbadfc27d64c5",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb72a52d500aa9e245f9ee6a1",
         "genres": [
           "downbeat",
           "electro",
@@ -532881,7 +532881,7 @@
       "artistDetails": {
         "artistId": "4883",
         "name": "Paul Kalkbrenner",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba9d9f6a2934bbadfc27d64c5",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb72a52d500aa9e245f9ee6a1",
         "genres": [
           "downbeat",
           "electro",
@@ -532915,7 +532915,7 @@
       "artistDetails": {
         "artistId": "4883",
         "name": "Paul Kalkbrenner",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba9d9f6a2934bbadfc27d64c5",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb72a52d500aa9e245f9ee6a1",
         "genres": [
           "downbeat",
           "electro",
@@ -532977,7 +532977,7 @@
       "artistDetails": {
         "artistId": "4883",
         "name": "Paul Kalkbrenner",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba9d9f6a2934bbadfc27d64c5",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb72a52d500aa9e245f9ee6a1",
         "genres": [
           "downbeat",
           "electro",
@@ -533011,7 +533011,7 @@
       "artistDetails": {
         "artistId": "4883",
         "name": "Paul Kalkbrenner",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba9d9f6a2934bbadfc27d64c5",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb72a52d500aa9e245f9ee6a1",
         "genres": [
           "downbeat",
           "electro",
@@ -533045,7 +533045,7 @@
       "artistDetails": {
         "artistId": "4883",
         "name": "Paul Kalkbrenner",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba9d9f6a2934bbadfc27d64c5",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb72a52d500aa9e245f9ee6a1",
         "genres": [
           "downbeat",
           "electro",
@@ -533079,7 +533079,7 @@
       "artistDetails": {
         "artistId": "4883",
         "name": "Paul Kalkbrenner",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba9d9f6a2934bbadfc27d64c5",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb72a52d500aa9e245f9ee6a1",
         "genres": [
           "downbeat",
           "electro",
@@ -533113,7 +533113,7 @@
       "artistDetails": {
         "artistId": "4883",
         "name": "Paul Kalkbrenner",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba9d9f6a2934bbadfc27d64c5",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb72a52d500aa9e245f9ee6a1",
         "genres": [
           "downbeat",
           "electro",
@@ -533374,7 +533374,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/6wMr4zKPrrR0UVz08WtUWc",
         "spotifyId": "6wMr4zKPrrR0UVz08WtUWc",
         "musicBrainzId": "7fa03932-cd68-498f-aa4f-d4a6a2ce6071",
-        "popularity": 68,
+        "popularity": 67,
         "followers": 1727650
       }
     },
@@ -533620,7 +533620,7 @@
         "country": null,
         "spotifyUrl": "https://open.spotify.com/artist/0RZjYEDyIgRfwTNVG5y2Bk",
         "spotifyId": "0RZjYEDyIgRfwTNVG5y2Bk",
-        "musicBrainzId": null,
+        "musicBrainzId": "7859ec20-67f5-4bbf-b533-4823bef1295b",
         "popularity": 22,
         "followers": 327
       }
@@ -533722,7 +533722,7 @@
         "country": "US",
         "spotifyUrl": "https://open.spotify.com/artist/16LyZ7r3rzPJqljgvz0fvq",
         "spotifyId": "16LyZ7r3rzPJqljgvz0fvq",
-        "musicBrainzId": null,
+        "musicBrainzId": "8353a6a9-815a-4c65-b495-c45fed04568f",
         "popularity": 37,
         "followers": 50959
       }
@@ -533784,7 +533784,7 @@
         "country": null,
         "spotifyUrl": "https://open.spotify.com/artist/0RZjYEDyIgRfwTNVG5y2Bk",
         "spotifyId": "0RZjYEDyIgRfwTNVG5y2Bk",
-        "musicBrainzId": null,
+        "musicBrainzId": "7859ec20-67f5-4bbf-b533-4823bef1295b",
         "popularity": 22,
         "followers": 327
       }
@@ -533833,7 +533833,7 @@
         "country": "FR",
         "spotifyUrl": "https://open.spotify.com/artist/3C046bLxNmvBQyaucinAhf",
         "spotifyId": "3C046bLxNmvBQyaucinAhf",
-        "musicBrainzId": null,
+        "musicBrainzId": "8355538f-34f1-4347-a090-5f1bd259c41a",
         "popularity": 35,
         "followers": 97144
       }
@@ -533861,7 +533861,7 @@
         "country": null,
         "spotifyUrl": "https://open.spotify.com/artist/0RZjYEDyIgRfwTNVG5y2Bk",
         "spotifyId": "0RZjYEDyIgRfwTNVG5y2Bk",
-        "musicBrainzId": null,
+        "musicBrainzId": "7859ec20-67f5-4bbf-b533-4823bef1295b",
         "popularity": 22,
         "followers": 327
       }
@@ -534478,7 +534478,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1",
         "spotifyId": "3BkRu2TGd2I1uBxZKddfg1",
         "musicBrainzId": "f812b317-6cd1-4083-9798-b6a4e5f97400",
-        "popularity": 68,
+        "popularity": 69,
         "followers": 651991
       }
     },
@@ -534500,7 +534500,7 @@
       "artistDetails": {
         "artistId": "5105",
         "name": "Gorgon City",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba8ceea1b597e7ac0b20a9e7b",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebdb8e96769c8dfcfea1391c81",
         "genres": [
           "deep house",
           "electronic",
@@ -534510,7 +534510,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx",
         "spotifyId": "4VNQWV2y1E97Eqo2D5UTjx",
         "musicBrainzId": "ba8aaa28-2de4-4d5c-824e-1e9d49235c55",
-        "popularity": 64,
+        "popularity": 62,
         "followers": 511653
       }
     },
@@ -534532,7 +534532,7 @@
       "artistDetails": {
         "artistId": "5785",
         "name": "RÜFÜS DU SOL",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb14324c06b24ca79a0fea7aec",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb7f329bea3e482d9a6dec3895",
         "genres": [
           "alternative dance",
           "edm",
@@ -534542,7 +534542,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj",
         "spotifyId": "5Pb27ujIyYb33zBqVysBkj",
         "musicBrainzId": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
-        "popularity": 79,
+        "popularity": 77,
         "followers": 2769988
       }
     },
@@ -534672,7 +534672,7 @@
       "artistDetails": {
         "artistId": "5785",
         "name": "RÜFÜS DU SOL",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb14324c06b24ca79a0fea7aec",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb7f329bea3e482d9a6dec3895",
         "genres": [
           "alternative dance",
           "edm",
@@ -534682,7 +534682,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj",
         "spotifyId": "5Pb27ujIyYb33zBqVysBkj",
         "musicBrainzId": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
-        "popularity": 79,
+        "popularity": 77,
         "followers": 2769988
       }
     },
@@ -534704,7 +534704,7 @@
       "artistDetails": {
         "artistId": "1153",
         "name": "Tinlicker",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb5c216e4bdf9cfd19c5e969be",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb6690a97712d77110c9c71663",
         "genres": [
           "dance",
           "melodic house",
@@ -534715,7 +534715,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5EmEZjq8eHEC6qFnT63Lza",
         "spotifyId": "5EmEZjq8eHEC6qFnT63Lza",
         "musicBrainzId": null,
-        "popularity": 66,
+        "popularity": 65,
         "followers": 253184
       }
     },
@@ -534771,7 +534771,7 @@
       "artistDetails": {
         "artistId": "5105",
         "name": "Gorgon City",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba8ceea1b597e7ac0b20a9e7b",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebdb8e96769c8dfcfea1391c81",
         "genres": [
           "deep house",
           "electronic",
@@ -534781,7 +534781,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx",
         "spotifyId": "4VNQWV2y1E97Eqo2D5UTjx",
         "musicBrainzId": "ba8aaa28-2de4-4d5c-824e-1e9d49235c55",
-        "popularity": 64,
+        "popularity": 62,
         "followers": 511653
       }
     },
@@ -534948,7 +534948,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1",
         "spotifyId": "3BkRu2TGd2I1uBxZKddfg1",
         "musicBrainzId": "f812b317-6cd1-4083-9798-b6a4e5f97400",
-        "popularity": 68,
+        "popularity": 69,
         "followers": 651991
       }
     },
@@ -535079,7 +535079,7 @@
       "artistDetails": {
         "artistId": "7627",
         "name": "Claptone",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc6bd77ee4ac835421fbaf08e",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebf8bbaf81da9d83a9a186715e",
         "genres": [
           "dance",
           "edm",
@@ -535091,7 +535091,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4mncDFjVLUa3s025Tct3Ry",
         "spotifyId": "4mncDFjVLUa3s025Tct3Ry",
         "musicBrainzId": "8c7692ea-6f9e-4f24-9b4f-b170df98afd7",
-        "popularity": 64,
+        "popularity": 62,
         "followers": 564709
       }
     },
@@ -535118,7 +535118,7 @@
       "artistDetails": {
         "artistId": "32357",
         "name": "Vintage Culture",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb2858408e6d69098e07329fd",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb0041f76b2e740b535b6919a3",
         "genres": [
           "brazilian bass",
           "edm",
@@ -535130,7 +535130,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts",
         "spotifyId": "28uJnu5EsrGml2tBd7y8ts",
         "musicBrainzId": "17978ff5-140c-43b7-85c6-d602a88af6c4",
-        "popularity": 73,
+        "popularity": 72,
         "followers": 1951209
       }
     },
@@ -535195,7 +535195,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN",
         "spotifyId": "4iBwchw0U0GZv5RfVYSMxN",
         "musicBrainzId": "788307a8-ca6a-4775-b9a2-8d27d2af71ce",
-        "popularity": 72,
+        "popularity": 71,
         "followers": 1023323
       }
     },
@@ -535220,7 +535220,7 @@
       "artistDetails": {
         "artistId": "7",
         "name": "The Weeknd",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc1719ac9e6a75c1c25835018",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb89d3ba07127dd8c954bcb70f",
         "genres": [
           "2010s",
           "2020s",
@@ -535238,7 +535238,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ",
         "spotifyId": "1Xyo4u8uXC1ZmMpatF05PJ",
         "musicBrainzId": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
-        "popularity": 96,
+        "popularity": 97,
         "followers": 130524416
       }
     },
@@ -535294,7 +535294,7 @@
       "artistDetails": {
         "artistId": "5105",
         "name": "Gorgon City",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba8ceea1b597e7ac0b20a9e7b",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebdb8e96769c8dfcfea1391c81",
         "genres": [
           "deep house",
           "electronic",
@@ -535304,7 +535304,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx",
         "spotifyId": "4VNQWV2y1E97Eqo2D5UTjx",
         "musicBrainzId": "ba8aaa28-2de4-4d5c-824e-1e9d49235c55",
-        "popularity": 64,
+        "popularity": 62,
         "followers": 511653
       }
     },
@@ -535339,7 +535339,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/43BxCL6t4c73BQnIJtry5v",
         "spotifyId": "43BxCL6t4c73BQnIJtry5v",
         "musicBrainzId": "51cbf154-4b7f-4ec5-86a7-d269ae7d101a",
-        "popularity": 73,
+        "popularity": 72,
         "followers": 584966
       }
     },
@@ -535480,7 +535480,7 @@
       "artistDetails": {
         "artistId": "5785",
         "name": "RÜFÜS DU SOL",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb14324c06b24ca79a0fea7aec",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb7f329bea3e482d9a6dec3895",
         "genres": [
           "alternative dance",
           "edm",
@@ -535490,7 +535490,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj",
         "spotifyId": "5Pb27ujIyYb33zBqVysBkj",
         "musicBrainzId": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
-        "popularity": 79,
+        "popularity": 77,
         "followers": 2769988
       }
     },
@@ -535512,7 +535512,7 @@
       "artistDetails": {
         "artistId": "5785",
         "name": "RÜFÜS DU SOL",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb14324c06b24ca79a0fea7aec",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb7f329bea3e482d9a6dec3895",
         "genres": [
           "alternative dance",
           "edm",
@@ -535522,7 +535522,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj",
         "spotifyId": "5Pb27ujIyYb33zBqVysBkj",
         "musicBrainzId": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
-        "popularity": 79,
+        "popularity": 77,
         "followers": 2769988
       }
     },
@@ -535618,7 +535618,7 @@
       "artistDetails": {
         "artistId": "4784",
         "name": "Chris Lake",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3c4c752f83e79a2f4f84341b",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb95a592ff038e50ddfbf7df35",
         "genres": [
           "bass house",
           "edm",
@@ -535631,7 +535631,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5Igpc9iLZ3YGtKeYfSrrOE",
         "spotifyId": "5Igpc9iLZ3YGtKeYfSrrOE",
         "musicBrainzId": "fca94d64-9ada-4264-9373-4158e2f7c7e7",
-        "popularity": 71,
+        "popularity": 69,
         "followers": 392823
       }
     },
@@ -536195,7 +536195,7 @@
         "country": "GB",
         "spotifyUrl": "https://open.spotify.com/artist/4W991QdgKWX4TO864ypInA",
         "spotifyId": "4W991QdgKWX4TO864ypInA",
-        "musicBrainzId": null,
+        "musicBrainzId": "dd64ccdc-8087-47ab-8774-a40a4c37a3d9",
         "popularity": 47,
         "followers": 93272
       }
@@ -536477,7 +536477,7 @@
         "country": "CH",
         "spotifyUrl": "https://open.spotify.com/artist/2bfx0bw0uVRyfikzS3h5Mg",
         "spotifyId": "2bfx0bw0uVRyfikzS3h5Mg",
-        "musicBrainzId": null,
+        "musicBrainzId": "f09d4f5a-fffa-4260-9215-a99baa88aae7",
         "popularity": 33,
         "followers": 24286
       }
@@ -536557,7 +536557,7 @@
         "country": "CH",
         "spotifyUrl": "https://open.spotify.com/artist/3xgj17ZsWxxU86S4qlWvOi",
         "spotifyId": "3xgj17ZsWxxU86S4qlWvOi",
-        "musicBrainzId": null,
+        "musicBrainzId": "c616aef1-e21f-46f8-864f-b7bad96f41b2",
         "popularity": 52,
         "followers": 240195
       }
@@ -536728,7 +536728,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1",
         "spotifyId": "3BkRu2TGd2I1uBxZKddfg1",
         "musicBrainzId": "f812b317-6cd1-4083-9798-b6a4e5f97400",
-        "popularity": 68,
+        "popularity": 69,
         "followers": 651991
       }
     },
@@ -536796,7 +536796,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1",
         "spotifyId": "3BkRu2TGd2I1uBxZKddfg1",
         "musicBrainzId": "f812b317-6cd1-4083-9798-b6a4e5f97400",
-        "popularity": 68,
+        "popularity": 69,
         "followers": 651991
       }
     },
@@ -537347,7 +537347,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/2loEsOijJ6XiGzWYFXMIRk",
         "spotifyId": "2loEsOijJ6XiGzWYFXMIRk",
         "musicBrainzId": "870549f3-6266-496f-a019-5762aadb713c",
-        "popularity": 74,
+        "popularity": 72,
         "followers": 400770
       }
     },
@@ -537379,7 +537379,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/2loEsOijJ6XiGzWYFXMIRk",
         "spotifyId": "2loEsOijJ6XiGzWYFXMIRk",
         "musicBrainzId": "870549f3-6266-496f-a019-5762aadb713c",
-        "popularity": 74,
+        "popularity": 72,
         "followers": 400770
       }
     },
@@ -537462,7 +537462,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/08jywfUS0hp8XYlYs0cvz8",
         "spotifyId": "08jywfUS0hp8XYlYs0cvz8",
         "musicBrainzId": "8a0a4b30-a611-42a9-8716-f530f99cb869",
-        "popularity": 67,
+        "popularity": 66,
         "followers": 259635
       }
     },
@@ -537493,7 +537493,7 @@
         "country": null,
         "spotifyUrl": "https://open.spotify.com/artist/6PnIMPBBvmCdioVFn2HFXP",
         "spotifyId": "6PnIMPBBvmCdioVFn2HFXP",
-        "musicBrainzId": null,
+        "musicBrainzId": "d5112c0f-13bf-4ca9-a7f3-86a44b23f542",
         "popularity": 33,
         "followers": 4653
       }
@@ -537632,7 +537632,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4W48hZAnAHVOC2c8WH8pcq",
         "spotifyId": "4W48hZAnAHVOC2c8WH8pcq",
         "musicBrainzId": "bb6eaced-69dd-4636-829f-9f987acc4fc3",
-        "popularity": 73,
+        "popularity": 72,
         "followers": 869702
       }
     },
@@ -537665,7 +537665,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5mIowAJMp7RKNheelruV5z",
         "spotifyId": "5mIowAJMp7RKNheelruV5z",
         "musicBrainzId": "ab886374-8565-4407-ac50-f76baadd4c7f",
-        "popularity": 68,
+        "popularity": 66,
         "followers": 262065
       }
     },
@@ -538241,7 +538241,7 @@
         "country": "US",
         "spotifyUrl": "https://open.spotify.com/artist/7yxi31szvlbwvKq9dYOmFI",
         "spotifyId": "7yxi31szvlbwvKq9dYOmFI",
-        "musicBrainzId": null,
+        "musicBrainzId": "0b0c25f4-f31c-46a5-a4fb-ccbf53d663bd",
         "popularity": 59,
         "followers": 559568
       }
@@ -538295,7 +538295,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/205i7E8fNVfojowcQSfK9m",
         "spotifyId": "205i7E8fNVfojowcQSfK9m",
         "musicBrainzId": "9b8548a9-5991-42a9-ba96-fe83bd238b7a",
-        "popularity": 73,
+        "popularity": 69,
         "followers": 575236
       }
     },
@@ -538358,7 +538358,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/205i7E8fNVfojowcQSfK9m",
         "spotifyId": "205i7E8fNVfojowcQSfK9m",
         "musicBrainzId": "9b8548a9-5991-42a9-ba96-fe83bd238b7a",
-        "popularity": 73,
+        "popularity": 69,
         "followers": 575236
       }
     },
@@ -538502,7 +538502,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/205i7E8fNVfojowcQSfK9m",
         "spotifyId": "205i7E8fNVfojowcQSfK9m",
         "musicBrainzId": "9b8548a9-5991-42a9-ba96-fe83bd238b7a",
-        "popularity": 73,
+        "popularity": 69,
         "followers": 575236
       }
     },
@@ -538568,7 +538568,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/205i7E8fNVfojowcQSfK9m",
         "spotifyId": "205i7E8fNVfojowcQSfK9m",
         "musicBrainzId": "9b8548a9-5991-42a9-ba96-fe83bd238b7a",
-        "popularity": 73,
+        "popularity": 69,
         "followers": 575236
       }
     },
@@ -538648,7 +538648,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/1GhPHrq36VKCY3ucVaZCfo",
         "spotifyId": "1GhPHrq36VKCY3ucVaZCfo",
         "musicBrainzId": "1946a82a-f927-40c2-8235-38d64f50d043",
-        "popularity": 71,
+        "popularity": 70,
         "followers": 2480296
       }
     },
@@ -538721,7 +538721,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/205i7E8fNVfojowcQSfK9m",
         "spotifyId": "205i7E8fNVfojowcQSfK9m",
         "musicBrainzId": "9b8548a9-5991-42a9-ba96-fe83bd238b7a",
-        "popularity": 73,
+        "popularity": 69,
         "followers": 575236
       }
     },
@@ -538743,13 +538743,13 @@
       "artistDetails": {
         "artistId": "65833",
         "name": "BYOR",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb0fea514512dab2194a309b41",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb693720b6744fb0643d14118a",
         "genres": [],
         "country": "RU",
         "spotifyUrl": "https://open.spotify.com/artist/0Upxnyh9nIUNSOmNE8WF4R",
         "spotifyId": "0Upxnyh9nIUNSOmNE8WF4R",
         "musicBrainzId": "17944d3f-8a08-474f-94e7-7c2665b9ea39",
-        "popularity": 66,
+        "popularity": 62,
         "followers": 37757
       }
     },
@@ -538785,7 +538785,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/205i7E8fNVfojowcQSfK9m",
         "spotifyId": "205i7E8fNVfojowcQSfK9m",
         "musicBrainzId": "9b8548a9-5991-42a9-ba96-fe83bd238b7a",
-        "popularity": 73,
+        "popularity": 69,
         "followers": 575236
       }
     },
@@ -539143,7 +539143,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/2TcGJdSOiOvITBzhvfX8XB",
         "spotifyId": "2TcGJdSOiOvITBzhvfX8XB",
         "musicBrainzId": "3987e049-8666-470a-a6f7-3ed6ffd110ba",
-        "popularity": 67,
+        "popularity": 66,
         "followers": 159733
       }
     },
@@ -539219,7 +539219,7 @@
       "artistDetails": {
         "artistId": "952",
         "name": "Joel Corry",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb6378d997b4687d2018a5e69d",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb04d1201a51ed6934647647bb",
         "genres": [
           "dance",
           "dance pop",
@@ -539232,7 +539232,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/6DgP9otnZw5z6daOntINxp",
         "spotifyId": "6DgP9otnZw5z6daOntINxp",
         "musicBrainzId": "7b545a9d-0be7-4a32-90ff-154489117216",
-        "popularity": 69,
+        "popularity": 67,
         "followers": 528641
       }
     },
@@ -539359,7 +539359,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/1HBjj22wzbscIZ9sEb5dyf",
         "spotifyId": "1HBjj22wzbscIZ9sEb5dyf",
         "musicBrainzId": "17678771-5799-4017-851a-319f25b6948d",
-        "popularity": 76,
+        "popularity": 74,
         "followers": 3968935
       }
     },
@@ -539394,7 +539394,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/39B7ChWwrWDs7zXlsu3MoP",
         "spotifyId": "39B7ChWwrWDs7zXlsu3MoP",
         "musicBrainzId": "bd804804-588f-423f-9f62-66ba93b4a5a4",
-        "popularity": 71,
+        "popularity": 69,
         "followers": 381913
       }
     },
@@ -539416,7 +539416,7 @@
       "artistDetails": {
         "artistId": "32357",
         "name": "Vintage Culture",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb2858408e6d69098e07329fd",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb0041f76b2e740b535b6919a3",
         "genres": [
           "brazilian bass",
           "edm",
@@ -539428,7 +539428,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts",
         "spotifyId": "28uJnu5EsrGml2tBd7y8ts",
         "musicBrainzId": "17978ff5-140c-43b7-85c6-d602a88af6c4",
-        "popularity": 73,
+        "popularity": 72,
         "followers": 1951209
       }
     },
@@ -539539,7 +539539,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/0xRXCcSX89eobfrshSVdyu",
         "spotifyId": "0xRXCcSX89eobfrshSVdyu",
         "musicBrainzId": "016b6741-a443-492c-ae7f-fb0378d3270e",
-        "popularity": 73,
+        "popularity": 72,
         "followers": 1082536
       }
     },
@@ -539658,7 +539658,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/61lyPtntblHJvA7FMMhi7E",
         "spotifyId": "61lyPtntblHJvA7FMMhi7E",
         "musicBrainzId": "6060d1bb-94f8-4863-89b9-425487f2f6b2",
-        "popularity": 70,
+        "popularity": 69,
         "followers": 879380
       }
     },
@@ -539803,7 +539803,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4Q6nIcaBED8qUel8bBx6Cr",
         "spotifyId": "4Q6nIcaBED8qUel8bBx6Cr",
         "musicBrainzId": "a2507d4d-3387-4d31-a6e8-f2c9794fb37e",
-        "popularity": 71,
+        "popularity": 70,
         "followers": 1314357
       }
     },
@@ -540157,7 +540157,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/21dVknSLCsK37cWozWDZZS",
         "spotifyId": "21dVknSLCsK37cWozWDZZS",
         "musicBrainzId": "1e29feb4-34b3-4032-b054-c13d737cfdf5",
-        "popularity": 69,
+        "popularity": 67,
         "followers": 154655
       }
     },
@@ -540286,7 +540286,7 @@
       "artistDetails": {
         "artistId": "7911",
         "name": "John Summit",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb81180f8a7fd1f2c2e657c436",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb20662b32f3dbabad755dfb53",
         "genres": [
           "dance",
           "edm",
@@ -540298,7 +540298,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205",
         "spotifyId": "7kNqXtgeIwFtelmRjWv205",
         "musicBrainzId": "2547c5e3-314c-4332-981d-f18c902a4086",
-        "popularity": 76,
+        "popularity": 78,
         "followers": 500893
       }
     },
@@ -540370,7 +540370,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/67hb7towEyKvt5Z8Bx306c",
         "spotifyId": "67hb7towEyKvt5Z8Bx306c",
         "musicBrainzId": "ac7e838c-3d95-47c2-92a9-81767ad7c217",
-        "popularity": 82,
+        "popularity": 81,
         "followers": 2496950
       }
     },
@@ -540475,7 +540475,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx",
         "spotifyId": "2CIMQHirSU0MQqyYHq0eOx",
         "musicBrainzId": "4a00ec9d-c635-463a-8cd4-eb61725f0c60",
-        "popularity": 68,
+        "popularity": 69,
         "followers": 2854788
       }
     },
@@ -540558,7 +540558,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/7MdlXmq2HViAJWo9cf30sR",
         "spotifyId": "7MdlXmq2HViAJWo9cf30sR",
         "musicBrainzId": "b643c24d-4cd6-4531-88bc-62b39ce43ee1",
-        "popularity": 74,
+        "popularity": 73,
         "followers": 290008
       }
     },
@@ -540580,7 +540580,7 @@
       "artistDetails": {
         "artistId": "7911",
         "name": "John Summit",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb81180f8a7fd1f2c2e657c436",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb20662b32f3dbabad755dfb53",
         "genres": [
           "dance",
           "edm",
@@ -540592,7 +540592,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205",
         "spotifyId": "7kNqXtgeIwFtelmRjWv205",
         "musicBrainzId": "2547c5e3-314c-4332-981d-f18c902a4086",
-        "popularity": 76,
+        "popularity": 78,
         "followers": 500893
       }
     },
@@ -540653,7 +540653,7 @@
       "artistDetails": {
         "artistId": "7911",
         "name": "John Summit",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb81180f8a7fd1f2c2e657c436",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb20662b32f3dbabad755dfb53",
         "genres": [
           "dance",
           "edm",
@@ -540665,7 +540665,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205",
         "spotifyId": "7kNqXtgeIwFtelmRjWv205",
         "musicBrainzId": "2547c5e3-314c-4332-981d-f18c902a4086",
-        "popularity": 76,
+        "popularity": 78,
         "followers": 500893
       }
     },
@@ -540818,7 +540818,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ",
         "spotifyId": "60d24wfXkVzDSfLS6hyCjZ",
         "musicBrainzId": "3e1f2ee4-16be-4406-bf18-6173840cf2b1",
-        "popularity": 78,
+        "popularity": 77,
         "followers": 15383151
       }
     },
@@ -540981,7 +540981,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4Y7tXHSEejGu1vQ9bwDdXW",
         "spotifyId": "4Y7tXHSEejGu1vQ9bwDdXW",
         "musicBrainzId": "34c63966-445c-4613-afe1-4f0e1e53ae9a",
-        "popularity": 66,
+        "popularity": 67,
         "followers": 1360557
       }
     },
@@ -541008,7 +541008,7 @@
         "country": "IT",
         "spotifyUrl": "https://open.spotify.com/artist/663f33ecwH8fNpgjNpHdrX",
         "spotifyId": "663f33ecwH8fNpgjNpHdrX",
-        "musicBrainzId": null,
+        "musicBrainzId": "3f78963b-c0ab-44d9-97ac-41b0e58714b0",
         "popularity": 35,
         "followers": 13598
       }
@@ -541895,7 +541895,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/7MdlXmq2HViAJWo9cf30sR",
         "spotifyId": "7MdlXmq2HViAJWo9cf30sR",
         "musicBrainzId": "b643c24d-4cd6-4531-88bc-62b39ce43ee1",
-        "popularity": 74,
+        "popularity": 73,
         "followers": 290008
       }
     },
@@ -541917,7 +541917,7 @@
       "artistDetails": {
         "artistId": "4784",
         "name": "Chris Lake",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3c4c752f83e79a2f4f84341b",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb95a592ff038e50ddfbf7df35",
         "genres": [
           "bass house",
           "edm",
@@ -541930,7 +541930,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5Igpc9iLZ3YGtKeYfSrrOE",
         "spotifyId": "5Igpc9iLZ3YGtKeYfSrrOE",
         "musicBrainzId": "fca94d64-9ada-4264-9373-4158e2f7c7e7",
-        "popularity": 71,
+        "popularity": 69,
         "followers": 392823
       }
     },
@@ -541997,7 +541997,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4kI8Ie27vjvonwaB2ePh8T",
         "spotifyId": "4kI8Ie27vjvonwaB2ePh8T",
         "musicBrainzId": "3599a39e-4e10-4cb5-90d4-c8a015ebc73b",
-        "popularity": 72,
+        "popularity": 71,
         "followers": 1641664
       }
     },
@@ -542061,7 +542061,7 @@
       "artistDetails": {
         "artistId": "4784",
         "name": "Chris Lake",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3c4c752f83e79a2f4f84341b",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb95a592ff038e50ddfbf7df35",
         "genres": [
           "bass house",
           "edm",
@@ -542074,7 +542074,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5Igpc9iLZ3YGtKeYfSrrOE",
         "spotifyId": "5Igpc9iLZ3YGtKeYfSrrOE",
         "musicBrainzId": "fca94d64-9ada-4264-9373-4158e2f7c7e7",
-        "popularity": 71,
+        "popularity": 69,
         "followers": 392823
       }
     },
@@ -542211,7 +542211,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN",
         "spotifyId": "4iBwchw0U0GZv5RfVYSMxN",
         "musicBrainzId": "788307a8-ca6a-4775-b9a2-8d27d2af71ce",
-        "popularity": 72,
+        "popularity": 71,
         "followers": 1023323
       }
     },
@@ -542233,7 +542233,7 @@
       "artistDetails": {
         "artistId": "4784",
         "name": "Chris Lake",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3c4c752f83e79a2f4f84341b",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb95a592ff038e50ddfbf7df35",
         "genres": [
           "bass house",
           "edm",
@@ -542246,7 +542246,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5Igpc9iLZ3YGtKeYfSrrOE",
         "spotifyId": "5Igpc9iLZ3YGtKeYfSrrOE",
         "musicBrainzId": "fca94d64-9ada-4264-9373-4158e2f7c7e7",
-        "popularity": 71,
+        "popularity": 69,
         "followers": 392823
       }
     },
@@ -542273,7 +542273,7 @@
       "artistDetails": {
         "artistId": "4784",
         "name": "Chris Lake",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3c4c752f83e79a2f4f84341b",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb95a592ff038e50ddfbf7df35",
         "genres": [
           "bass house",
           "edm",
@@ -542286,7 +542286,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5Igpc9iLZ3YGtKeYfSrrOE",
         "spotifyId": "5Igpc9iLZ3YGtKeYfSrrOE",
         "musicBrainzId": "fca94d64-9ada-4264-9373-4158e2f7c7e7",
-        "popularity": 71,
+        "popularity": 69,
         "followers": 392823
       }
     },
@@ -542454,7 +542454,7 @@
         "country": null,
         "spotifyUrl": "https://open.spotify.com/artist/3rCd7KCezai2nGe2pPREMU",
         "spotifyId": "3rCd7KCezai2nGe2pPREMU",
-        "musicBrainzId": null,
+        "musicBrainzId": "e678fa62-5d24-4844-9c93-65dc20c97a9c",
         "popularity": 14,
         "followers": 2847
       }
@@ -542774,7 +542774,7 @@
         "country": null,
         "spotifyUrl": "https://open.spotify.com/artist/1doQgXssRfKnLx70adszbK",
         "spotifyId": "1doQgXssRfKnLx70adszbK",
-        "musicBrainzId": null,
+        "musicBrainzId": "54152285-386d-4681-8054-fb9c02cecbad",
         "popularity": 38,
         "followers": 142628
       }
@@ -543409,7 +543409,7 @@
       "artistDetails": {
         "artistId": "65957",
         "name": "SIDEPIECE",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb198a96a62e2d5ee6703b2561",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb9fdd0f34084ce53189b87ec4",
         "genres": [
           "tech house",
           "edm"
@@ -543418,7 +543418,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5czbzNZZfWpyFgZyfT3Mkk",
         "spotifyId": "5czbzNZZfWpyFgZyfT3Mkk",
         "musicBrainzId": "9afee8b9-0cb8-4e85-9d20-329dbf7d8cc5",
-        "popularity": 65,
+        "popularity": 67,
         "followers": 116787
       }
     },
@@ -543440,7 +543440,7 @@
       "artistDetails": {
         "artistId": "4784",
         "name": "Chris Lake",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3c4c752f83e79a2f4f84341b",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb95a592ff038e50ddfbf7df35",
         "genres": [
           "bass house",
           "edm",
@@ -543453,7 +543453,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5Igpc9iLZ3YGtKeYfSrrOE",
         "spotifyId": "5Igpc9iLZ3YGtKeYfSrrOE",
         "musicBrainzId": "fca94d64-9ada-4264-9373-4158e2f7c7e7",
-        "popularity": 71,
+        "popularity": 69,
         "followers": 392823
       }
     },
@@ -543475,7 +543475,7 @@
       "artistDetails": {
         "artistId": "65957",
         "name": "SIDEPIECE",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb198a96a62e2d5ee6703b2561",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb9fdd0f34084ce53189b87ec4",
         "genres": [
           "tech house",
           "edm"
@@ -543484,7 +543484,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5czbzNZZfWpyFgZyfT3Mkk",
         "spotifyId": "5czbzNZZfWpyFgZyfT3Mkk",
         "musicBrainzId": "9afee8b9-0cb8-4e85-9d20-329dbf7d8cc5",
-        "popularity": 65,
+        "popularity": 67,
         "followers": 116787
       }
     },
@@ -543563,7 +543563,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4qLwtWhlhyAoQ4S9mSrDW9",
         "spotifyId": "4qLwtWhlhyAoQ4S9mSrDW9",
         "musicBrainzId": "1344f59a-37e6-4026-9f80-75de26e9b5c4",
-        "popularity": 69,
+        "popularity": 65,
         "followers": 118180
       }
     },
@@ -543740,7 +543740,7 @@
       "artistDetails": {
         "artistId": "5105",
         "name": "Gorgon City",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eba8ceea1b597e7ac0b20a9e7b",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebdb8e96769c8dfcfea1391c81",
         "genres": [
           "deep house",
           "electronic",
@@ -543750,7 +543750,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx",
         "spotifyId": "4VNQWV2y1E97Eqo2D5UTjx",
         "musicBrainzId": "ba8aaa28-2de4-4d5c-824e-1e9d49235c55",
-        "popularity": 64,
+        "popularity": 62,
         "followers": 511653
       }
     },
@@ -543812,7 +543812,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/205i7E8fNVfojowcQSfK9m",
         "spotifyId": "205i7E8fNVfojowcQSfK9m",
         "musicBrainzId": "9b8548a9-5991-42a9-ba96-fe83bd238b7a",
-        "popularity": 73,
+        "popularity": 69,
         "followers": 575236
       }
     },
@@ -543851,7 +543851,7 @@
       "artistDetails": {
         "artistId": "658",
         "name": "ACRAZE",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb5662c8be5f5e8e8ddd9f9aa2",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3650ae3be0638e6ca2d77465",
         "genres": [
           "2020s",
           "bass house",
@@ -543866,7 +543866,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4pnp4w9g30yLfVIAFnZMRd",
         "spotifyId": "4pnp4w9g30yLfVIAFnZMRd",
         "musicBrainzId": "e21e0137-b42d-44a5-abd6-c6ac160d0d7d",
-        "popularity": 64,
+        "popularity": 60,
         "followers": 148538
       }
     },
@@ -543956,7 +543956,7 @@
       "artistDetails": {
         "artistId": "7911",
         "name": "John Summit",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb81180f8a7fd1f2c2e657c436",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb20662b32f3dbabad755dfb53",
         "genres": [
           "dance",
           "edm",
@@ -543968,7 +543968,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205",
         "spotifyId": "7kNqXtgeIwFtelmRjWv205",
         "musicBrainzId": "2547c5e3-314c-4332-981d-f18c902a4086",
-        "popularity": 76,
+        "popularity": 78,
         "followers": 500893
       }
     },
@@ -544044,7 +544044,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5Kmr0b3ip8g9P2i0dLTC3Z",
         "spotifyId": "5Kmr0b3ip8g9P2i0dLTC3Z",
         "musicBrainzId": "9b2f64a8-98ea-433b-bfe0-2675c02b08db",
-        "popularity": 74,
+        "popularity": 73,
         "followers": 403530
       }
     },
@@ -544102,7 +544102,7 @@
       "artistDetails": {
         "artistId": "1324",
         "name": "Mau P",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc494c9e97f2c6ee7560db705",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb19e9a2b64d09e0dcbd3c5541",
         "genres": [
           "2000s",
           "2010s",
@@ -544124,7 +544124,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/0w1sbtZVQoK6GzV4A4OkCv",
         "spotifyId": "0w1sbtZVQoK6GzV4A4OkCv",
         "musicBrainzId": "429ea265-e9d0-40fc-b193-e1e4b6b7fbdf",
-        "popularity": 70,
+        "popularity": 66,
         "followers": 187719
       }
     },
@@ -544163,7 +544163,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ",
         "spotifyId": "60d24wfXkVzDSfLS6hyCjZ",
         "musicBrainzId": "3e1f2ee4-16be-4406-bf18-6173840cf2b1",
-        "popularity": 78,
+        "popularity": 77,
         "followers": 15383151
       }
     },
@@ -544228,7 +544228,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/0xRXCcSX89eobfrshSVdyu",
         "spotifyId": "0xRXCcSX89eobfrshSVdyu",
         "musicBrainzId": "016b6741-a443-492c-ae7f-fb0378d3270e",
-        "popularity": 73,
+        "popularity": 72,
         "followers": 1082536
       }
     },
@@ -544262,7 +544262,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/3t5xRXzsuZmMDkQzgOX35S",
         "spotifyId": "3t5xRXzsuZmMDkQzgOX35S",
         "musicBrainzId": "163218c2-9e0f-4d2d-aecb-ebbdef6aab70",
-        "popularity": 79,
+        "popularity": 78,
         "followers": 3478595
       }
     },
@@ -544293,7 +544293,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4qLwtWhlhyAoQ4S9mSrDW9",
         "spotifyId": "4qLwtWhlhyAoQ4S9mSrDW9",
         "musicBrainzId": "1344f59a-37e6-4026-9f80-75de26e9b5c4",
-        "popularity": 69,
+        "popularity": 65,
         "followers": 118180
       }
     },
@@ -544430,7 +544430,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4",
         "spotifyId": "3an9rnsXKPCAMlZgH4A0n4",
         "musicBrainzId": null,
-        "popularity": 71,
+        "popularity": 72,
         "followers": 295573
       }
     },
@@ -544459,7 +544459,7 @@
         "country": "CL",
         "spotifyUrl": "https://open.spotify.com/artist/6x9CKUBQ96VjXxKgGE5hIw",
         "spotifyId": "6x9CKUBQ96VjXxKgGE5hIw",
-        "musicBrainzId": null,
+        "musicBrainzId": "024dd6ab-91a2-47e7-ac7e-508b2bf0cf5c",
         "popularity": 57,
         "followers": 47638
       }
@@ -544514,7 +544514,7 @@
       "artistDetails": {
         "artistId": "1324",
         "name": "Mau P",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc494c9e97f2c6ee7560db705",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb19e9a2b64d09e0dcbd3c5541",
         "genres": [
           "2000s",
           "2010s",
@@ -544536,7 +544536,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/0w1sbtZVQoK6GzV4A4OkCv",
         "spotifyId": "0w1sbtZVQoK6GzV4A4OkCv",
         "musicBrainzId": "429ea265-e9d0-40fc-b193-e1e4b6b7fbdf",
-        "popularity": 70,
+        "popularity": 66,
         "followers": 187719
       }
     },
@@ -544572,7 +544572,7 @@
         "country": "FR",
         "spotifyUrl": "https://open.spotify.com/artist/1KpCi9BOfviCVhmpI4G2sY",
         "spotifyId": "1KpCi9BOfviCVhmpI4G2sY",
-        "musicBrainzId": null,
+        "musicBrainzId": "374a63ed-2502-495a-8e31-139e3ed7507e",
         "popularity": 58,
         "followers": 419670
       }
@@ -544595,13 +544595,13 @@
       "artistDetails": {
         "artistId": "8155",
         "name": "BL3SS",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb0b585b9882a2dc5bead2d1d",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb681ef7aa80d0c8b0e40e4011",
         "genres": [],
         "country": "GB",
         "spotifyUrl": "https://open.spotify.com/artist/6kbR2eL4hecj3rFwGOsYsI",
         "spotifyId": "6kbR2eL4hecj3rFwGOsYsI",
         "musicBrainzId": "04f4b948-0e30-45b9-86ed-e1f596ce9164",
-        "popularity": 71,
+        "popularity": 67,
         "followers": 44872
       }
     },
@@ -544777,7 +544777,7 @@
       "artistDetails": {
         "artistId": "65957",
         "name": "SIDEPIECE",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb198a96a62e2d5ee6703b2561",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb9fdd0f34084ce53189b87ec4",
         "genres": [
           "tech house",
           "edm"
@@ -544786,7 +544786,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5czbzNZZfWpyFgZyfT3Mkk",
         "spotifyId": "5czbzNZZfWpyFgZyfT3Mkk",
         "musicBrainzId": "9afee8b9-0cb8-4e85-9d20-329dbf7d8cc5",
-        "popularity": 65,
+        "popularity": 67,
         "followers": 116787
       }
     },
@@ -544825,7 +544825,7 @@
       "artistDetails": {
         "artistId": "658",
         "name": "ACRAZE",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb5662c8be5f5e8e8ddd9f9aa2",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3650ae3be0638e6ca2d77465",
         "genres": [
           "2020s",
           "bass house",
@@ -544840,7 +544840,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4pnp4w9g30yLfVIAFnZMRd",
         "spotifyId": "4pnp4w9g30yLfVIAFnZMRd",
         "musicBrainzId": "e21e0137-b42d-44a5-abd6-c6ac160d0d7d",
-        "popularity": 64,
+        "popularity": 60,
         "followers": 148538
       }
     },
@@ -545001,7 +545001,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W",
         "spotifyId": "0NGAZxHanS9e0iNHpR8f2W",
         "musicBrainzId": "311dc522-c8c6-4114-9b6c-3ed0ed41316f",
-        "popularity": 79,
+        "popularity": 78,
         "followers": 11437704
       }
     },
@@ -545023,13 +545023,13 @@
       "artistDetails": {
         "artistId": "8155",
         "name": "BL3SS",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebb0b585b9882a2dc5bead2d1d",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb681ef7aa80d0c8b0e40e4011",
         "genres": [],
         "country": "GB",
         "spotifyUrl": "https://open.spotify.com/artist/6kbR2eL4hecj3rFwGOsYsI",
         "spotifyId": "6kbR2eL4hecj3rFwGOsYsI",
         "musicBrainzId": "04f4b948-0e30-45b9-86ed-e1f596ce9164",
-        "popularity": 71,
+        "popularity": 67,
         "followers": 44872
       }
     },
@@ -545090,7 +545090,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4qLwtWhlhyAoQ4S9mSrDW9",
         "spotifyId": "4qLwtWhlhyAoQ4S9mSrDW9",
         "musicBrainzId": "1344f59a-37e6-4026-9f80-75de26e9b5c4",
-        "popularity": 69,
+        "popularity": 65,
         "followers": 118180
       }
     },
@@ -545468,7 +545468,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4qLwtWhlhyAoQ4S9mSrDW9",
         "spotifyId": "4qLwtWhlhyAoQ4S9mSrDW9",
         "musicBrainzId": "1344f59a-37e6-4026-9f80-75de26e9b5c4",
-        "popularity": 69,
+        "popularity": 65,
         "followers": 118180
       }
     },
@@ -545510,7 +545510,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W",
         "spotifyId": "0NGAZxHanS9e0iNHpR8f2W",
         "musicBrainzId": "311dc522-c8c6-4114-9b6c-3ed0ed41316f",
-        "popularity": 79,
+        "popularity": 78,
         "followers": 11437704
       }
     },
@@ -545540,7 +545540,7 @@
         "country": null,
         "spotifyUrl": "https://open.spotify.com/artist/0RViEWnZO2VhmY4oI0PhF9",
         "spotifyId": "0RViEWnZO2VhmY4oI0PhF9",
-        "musicBrainzId": null,
+        "musicBrainzId": "d499a6bd-f458-4d8d-9f0c-5980962d1acf",
         "popularity": 52,
         "followers": 127097
       }
@@ -545712,7 +545712,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/205i7E8fNVfojowcQSfK9m",
         "spotifyId": "205i7E8fNVfojowcQSfK9m",
         "musicBrainzId": "9b8548a9-5991-42a9-ba96-fe83bd238b7a",
-        "popularity": 73,
+        "popularity": 69,
         "followers": 575236
       }
     },
@@ -545754,7 +545754,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/2CIMQHirSU0MQqyYHq0eOx",
         "spotifyId": "2CIMQHirSU0MQqyYHq0eOx",
         "musicBrainzId": "4a00ec9d-c635-463a-8cd4-eb61725f0c60",
-        "popularity": 68,
+        "popularity": 69,
         "followers": 2854788
       }
     },
@@ -545888,7 +545888,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4qLwtWhlhyAoQ4S9mSrDW9",
         "spotifyId": "4qLwtWhlhyAoQ4S9mSrDW9",
         "musicBrainzId": "1344f59a-37e6-4026-9f80-75de26e9b5c4",
-        "popularity": 69,
+        "popularity": 65,
         "followers": 118180
       }
     },
@@ -545945,7 +545945,7 @@
       "artistDetails": {
         "artistId": "1324",
         "name": "Mau P",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebc494c9e97f2c6ee7560db705",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb19e9a2b64d09e0dcbd3c5541",
         "genres": [
           "2000s",
           "2010s",
@@ -545967,7 +545967,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/0w1sbtZVQoK6GzV4A4OkCv",
         "spotifyId": "0w1sbtZVQoK6GzV4A4OkCv",
         "musicBrainzId": "429ea265-e9d0-40fc-b193-e1e4b6b7fbdf",
-        "popularity": 70,
+        "popularity": 66,
         "followers": 187719
       }
     },
@@ -545989,7 +545989,7 @@
       "artistDetails": {
         "artistId": "7911",
         "name": "John Summit",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb81180f8a7fd1f2c2e657c436",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb20662b32f3dbabad755dfb53",
         "genres": [
           "dance",
           "edm",
@@ -546001,7 +546001,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205",
         "spotifyId": "7kNqXtgeIwFtelmRjWv205",
         "musicBrainzId": "2547c5e3-314c-4332-981d-f18c902a4086",
-        "popularity": 76,
+        "popularity": 78,
         "followers": 500893
       }
     },
@@ -546098,7 +546098,7 @@
         "country": "US",
         "spotifyUrl": "https://open.spotify.com/artist/4kBCXTJBl1aY9pDHONsjfr",
         "spotifyId": "4kBCXTJBl1aY9pDHONsjfr",
-        "musicBrainzId": null,
+        "musicBrainzId": "8279dcca-1332-4570-ba8c-069841300956",
         "popularity": 62,
         "followers": 53255
       }
@@ -546121,7 +546121,7 @@
       "artistDetails": {
         "artistId": "66047",
         "name": "it's murph",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb7612cb08f02d0129ca892240",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb44f42433d8924aa0c9ff0878",
         "genres": [
           "stutter house",
           "house"
@@ -546130,7 +546130,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/3zW0xazqnHoq9QV9zBROVC",
         "spotifyId": "3zW0xazqnHoq9QV9zBROVC",
         "musicBrainzId": "c35a1e47-7e65-4a85-8e16-02b381c57bdd",
-        "popularity": 66,
+        "popularity": 62,
         "followers": 88723
       }
     },
@@ -546261,7 +546261,7 @@
       "artistDetails": {
         "artistId": "65957",
         "name": "SIDEPIECE",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb198a96a62e2d5ee6703b2561",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb9fdd0f34084ce53189b87ec4",
         "genres": [
           "tech house",
           "edm"
@@ -546270,7 +546270,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5czbzNZZfWpyFgZyfT3Mkk",
         "spotifyId": "5czbzNZZfWpyFgZyfT3Mkk",
         "musicBrainzId": "9afee8b9-0cb8-4e85-9d20-329dbf7d8cc5",
-        "popularity": 65,
+        "popularity": 67,
         "followers": 116787
       }
     },
@@ -546334,7 +546334,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4qLwtWhlhyAoQ4S9mSrDW9",
         "spotifyId": "4qLwtWhlhyAoQ4S9mSrDW9",
         "musicBrainzId": "1344f59a-37e6-4026-9f80-75de26e9b5c4",
-        "popularity": 69,
+        "popularity": 65,
         "followers": 118180
       }
     },
@@ -546892,7 +546892,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4qLwtWhlhyAoQ4S9mSrDW9",
         "spotifyId": "4qLwtWhlhyAoQ4S9mSrDW9",
         "musicBrainzId": "1344f59a-37e6-4026-9f80-75de26e9b5c4",
-        "popularity": 69,
+        "popularity": 65,
         "followers": 118180
       }
     },
@@ -546961,7 +546961,7 @@
       "artistDetails": {
         "artistId": "66047",
         "name": "it's murph",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb7612cb08f02d0129ca892240",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb44f42433d8924aa0c9ff0878",
         "genres": [
           "stutter house",
           "house"
@@ -546970,7 +546970,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/3zW0xazqnHoq9QV9zBROVC",
         "spotifyId": "3zW0xazqnHoq9QV9zBROVC",
         "musicBrainzId": "c35a1e47-7e65-4a85-8e16-02b381c57bdd",
-        "popularity": 66,
+        "popularity": 62,
         "followers": 88723
       }
     },
@@ -547006,7 +547006,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/6wPhSqRtPu1UhRCDX5yaDJ",
         "spotifyId": "6wPhSqRtPu1UhRCDX5yaDJ",
         "musicBrainzId": "1fda852b-92e9-4562-82fa-c52820a77b23",
-        "popularity": 74,
+        "popularity": 73,
         "followers": 6794047
       }
     },
@@ -547038,7 +547038,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4SpbR6yFEvexJuaBpgAU5p",
         "spotifyId": "4SpbR6yFEvexJuaBpgAU5p",
         "musicBrainzId": "1ee37742-1e3d-4e61-84d2-bc85f4c1459a",
-        "popularity": 82,
+        "popularity": 81,
         "followers": 11950369
       }
     },
@@ -547203,7 +547203,7 @@
         "country": "Los Angeles",
         "spotifyUrl": "https://open.spotify.com/artist/4q0N3EI67tVnAeeaXbNQIj",
         "spotifyId": "4q0N3EI67tVnAeeaXbNQIj",
-        "musicBrainzId": null,
+        "musicBrainzId": "32c9d11e-a63f-483f-8bed-b51fee2a81c5",
         "popularity": 55,
         "followers": 51762
       }
@@ -547285,7 +547285,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/1l9d7B8W0IHy3LqWsxP2SH",
         "spotifyId": "1l9d7B8W0IHy3LqWsxP2SH",
         "musicBrainzId": "dfe78af2-779e-4137-826a-3073a16e3278",
-        "popularity": 68,
+        "popularity": 73,
         "followers": 916305
       }
     },
@@ -547543,7 +547543,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/21dVknSLCsK37cWozWDZZS",
         "spotifyId": "21dVknSLCsK37cWozWDZZS",
         "musicBrainzId": "1e29feb4-34b3-4032-b054-c13d737cfdf5",
-        "popularity": 69,
+        "popularity": 67,
         "followers": 154655
       }
     },
@@ -547729,7 +547729,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4bL2B6hmLlMWnUEZnorEtG",
         "spotifyId": "4bL2B6hmLlMWnUEZnorEtG",
         "musicBrainzId": "930448f9-a67a-402f-bc73-2bf6b279afaa",
-        "popularity": 74,
+        "popularity": 73,
         "followers": 1355695
       }
     },
@@ -547788,7 +547788,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz",
         "spotifyId": "4D75GcNG95ebPtNvoNVXhz",
         "musicBrainzId": "a3ee920f-4e7f-4993-8aca-4b8538cfaa4a",
-        "popularity": 76,
+        "popularity": 75,
         "followers": 4223573
       }
     },
@@ -547982,7 +547982,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/4qLwtWhlhyAoQ4S9mSrDW9",
         "spotifyId": "4qLwtWhlhyAoQ4S9mSrDW9",
         "musicBrainzId": "1344f59a-37e6-4026-9f80-75de26e9b5c4",
-        "popularity": 69,
+        "popularity": 65,
         "followers": 118180
       }
     },
@@ -548360,7 +548360,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5he5w2lnU9x7JFhnwcekXX",
         "spotifyId": "5he5w2lnU9x7JFhnwcekXX",
         "musicBrainzId": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
-        "popularity": 78,
+        "popularity": 77,
         "followers": 7736408
       }
     },
@@ -548393,7 +548393,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/7MdlXmq2HViAJWo9cf30sR",
         "spotifyId": "7MdlXmq2HViAJWo9cf30sR",
         "musicBrainzId": "b643c24d-4cd6-4531-88bc-62b39ce43ee1",
-        "popularity": 74,
+        "popularity": 73,
         "followers": 290008
       }
     },
@@ -548567,7 +548567,7 @@
         "country": "GB",
         "spotifyUrl": "https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh",
         "spotifyId": "7Eu1txygG6nJttLHbZdQOh",
-        "musicBrainzId": null,
+        "musicBrainzId": "3bcff06f-675a-451f-9075-99e8657047e8",
         "popularity": 62,
         "followers": 845946
       }
@@ -548607,7 +548607,7 @@
       "artistDetails": {
         "artistId": "4784",
         "name": "Chris Lake",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb3c4c752f83e79a2f4f84341b",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb95a592ff038e50ddfbf7df35",
         "genres": [
           "bass house",
           "edm",
@@ -548620,7 +548620,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5Igpc9iLZ3YGtKeYfSrrOE",
         "spotifyId": "5Igpc9iLZ3YGtKeYfSrrOE",
         "musicBrainzId": "fca94d64-9ada-4264-9373-4158e2f7c7e7",
-        "popularity": 71,
+        "popularity": 69,
         "followers": 392823
       }
     },
@@ -548748,7 +548748,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/7MdlXmq2HViAJWo9cf30sR",
         "spotifyId": "7MdlXmq2HViAJWo9cf30sR",
         "musicBrainzId": "b643c24d-4cd6-4531-88bc-62b39ce43ee1",
-        "popularity": 74,
+        "popularity": 73,
         "followers": 290008
       }
     },
@@ -548795,7 +548795,7 @@
         "country": "GB",
         "spotifyUrl": "https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh",
         "spotifyId": "7Eu1txygG6nJttLHbZdQOh",
-        "musicBrainzId": null,
+        "musicBrainzId": "3bcff06f-675a-451f-9075-99e8657047e8",
         "popularity": 62,
         "followers": 845946
       }
@@ -548945,7 +548945,7 @@
         "country": "GB",
         "spotifyUrl": "https://open.spotify.com/artist/1mFGfrveXbpolppPgO29Io",
         "spotifyId": "1mFGfrveXbpolppPgO29Io",
-        "musicBrainzId": null,
+        "musicBrainzId": "25567315-afed-4c3a-a009-4fa95e14a982",
         "popularity": 52,
         "followers": 27640
       }
@@ -549036,7 +549036,7 @@
       "artistDetails": {
         "artistId": "65957",
         "name": "SIDEPIECE",
-        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb198a96a62e2d5ee6703b2561",
+        "imageUrl": "https://i.scdn.co/image/ab6761610000e5eb9fdd0f34084ce53189b87ec4",
         "genres": [
           "tech house",
           "edm"
@@ -549045,7 +549045,7 @@
         "spotifyUrl": "https://open.spotify.com/artist/5czbzNZZfWpyFgZyfT3Mkk",
         "spotifyId": "5czbzNZZfWpyFgZyfT3Mkk",
         "musicBrainzId": "9afee8b9-0cb8-4e85-9d20-329dbf7d8cc5",
-        "popularity": 65,
+        "popularity": 67,
         "followers": 116787
       }
     },
@@ -549454,7 +549454,7 @@
         "country": null,
         "spotifyUrl": "https://open.spotify.com/artist/7lz52Oe1rAo5DwfSRwFsQL",
         "spotifyId": "7lz52Oe1rAo5DwfSRwFsQL",
-        "musicBrainzId": null,
+        "musicBrainzId": "841d896e-e5d7-4dfb-baaa-dff85ae0049f",
         "popularity": 55,
         "followers": 9108
       }
@@ -549732,7 +549732,7 @@
       "album": "Sunny Grooves EP",
       "artworkUrl": "https://i.scdn.co/image/ab67616d0000b2731a873c1a5222b04c775262a1",
       "genre": "Electro, tech house",
-      "country": null,
+      "country": "IT",
       "spotifyUrl": "https://open.spotify.com/track/4f3eEQK7cj8yi4slERstDq",
       "camelot": "2A",
       "overallVolume": "-9.0",
@@ -549748,10 +549748,10 @@
         "name": "Amedeo Picone",
         "imageUrl": "https://i.scdn.co/image/ab6761610000e5ebeaaee2ab07b2a84b96db8ee9",
         "genres": [],
-        "country": null,
+        "country": "IT",
         "spotifyUrl": "https://open.spotify.com/artist/0ER3TzKAxD9g6i0AkATjg6",
         "spotifyId": "0ER3TzKAxD9g6i0AkATjg6",
-        "musicBrainzId": null,
+        "musicBrainzId": "7f9100db-9e26-4685-915d-657cb2434a3a",
         "popularity": 41,
         "followers": 1202
       }
@@ -549949,7 +549949,7 @@
         "country": "IT",
         "spotifyUrl": "https://open.spotify.com/artist/7itMGcVGRKS43LcTQvJitf",
         "spotifyId": "7itMGcVGRKS43LcTQvJitf",
-        "musicBrainzId": null,
+        "musicBrainzId": "3bf74908-e8b3-4158-8fae-4fd795bb4474",
         "popularity": 61,
         "followers": 35309
       }
